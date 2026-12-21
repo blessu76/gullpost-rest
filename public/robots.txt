@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gullpost.ipe.rest/sitemap.xml

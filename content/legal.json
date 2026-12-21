@@ -1,0 +1,242 @@
+{
+  "en": {
+    "updated": "Last updated",
+    "common": "Read the ipe studio common policy",
+    "privacy_intro": "Gullpost · Island Mail Flight is a single-player game. This page explains, in plain language, what the app and this website do with your information.",
+    "privacy_points": [
+      "The game plays offline. It does not need an account and does not collect your name or email to be played.",
+      "No advertising and no third-party tracking scripts run on this site or in the app.",
+      "Progress (routes cleared, parts, coins) is saved on your device; on iOS it may sync through your own iCloud key-value store.",
+      "Optional leaderboards use Apple Game Center. You choose a nickname there; nothing is sent unless you open a board.",
+      "This website sets no cookies of its own and loads no external resources."
+    ],
+    "terms_intro": "These terms cover your use of the Gullpost website and the Gullpost mobile game, provided by ipe studio.",
+    "terms_points": [
+      "Gullpost is provided as is, for personal entertainment. We do our best to keep it running but cannot promise it is free of faults.",
+      "Do not reverse-engineer, redistribute or resell the game or its artwork.",
+      "In-game coins and parts have no cash value and can’t be exchanged or refunded.",
+      "The story, characters and art of Gullpost remain the property of ipe studio.",
+      "For anything not covered here, the ipe studio common policy applies."
+    ]
+  },
+  "ko": {
+    "updated": "최종 수정",
+    "common": "ipe studio 공통 방침 보기",
+    "privacy_intro": "「갈매기 우편」은 한 사람이 즐기는 게임입니다. 이 페이지는 앱과 이 웹사이트가 이용자의 정보를 어떻게 다루는지 쉬운 말로 적었습니다.",
+    "privacy_points": [
+      "게임은 오프라인으로 동작합니다. 계정이 필요 없고, 플레이를 위해 이름이나 이메일을 받지 않습니다.",
+      "이 사이트와 앱에는 광고도, 제3자 추적 스크립트도 없습니다.",
+      "진행 상황(깬 항로·부품·코인)은 기기에 저장되고, iOS에서는 이용자 본인의 iCloud 키-값 저장소로 동기화될 수 있습니다.",
+      "선택형 순위표는 Apple Game Center를 씁니다. 닉네임은 그곳에서 직접 정하고, 순위표를 열지 않으면 아무것도 보내지 않습니다.",
+      "이 웹사이트는 자체 쿠키를 쓰지 않고 외부 자원을 불러오지 않습니다."
+    ],
+    "terms_intro": "이 약관은 ipe studio가 제공하는 「갈매기 우편」 웹사이트와 모바일 게임의 이용에 적용됩니다.",
+    "terms_points": [
+      "「갈매기 우편」은 개인적 즐거움을 위해 있는 그대로 제공됩니다. 잘 돌아가도록 최선을 다하지만 결함이 없음을 보장하지는 않습니다.",
+      "게임과 그 그림을 역설계하거나 재배포·재판매하지 마세요.",
+      "게임 안의 코인과 부품은 현금 가치가 없고 환전·환불되지 않습니다.",
+      "「갈매기 우편」의 이야기·등장인물·그림은 ipe studio의 자산입니다.",
+      "여기에 없는 내용은 ipe studio 공통 방침을 따릅니다."
+    ]
+  },
+  "ja": {
+    "updated": "最終更新",
+    "common": "ipe studio 共通ポリシーを見る",
+    "privacy_intro": "「カモメ便」は一人で遊ぶゲームです。このページでは、アプリとこのウェブサイトがあなたの情報をどう扱うかを平易に説明します。",
+    "privacy_points": [
+      "ゲームはオフラインで動作します。アカウントは不要で、プレイのために氏名やメールを受け取ることはありません。",
+      "このサイトとアプリには広告も第三者トラッキングもありません。",
+      "進行状況(クリアした航路・部品・コイン)は端末に保存され、iOS ではご自身の iCloud キー値ストアで同期されることがあります。",
+      "任意のランキングは Apple Game Center を使います。ニックネームはそこで決め、ランキングを開かない限り何も送信しません。",
+      "このウェブサイトは独自の Cookie を使わず、外部リソースも読み込みません。"
+    ],
+    "terms_intro": "本規約は、ipe studio が提供する「カモメ便」のウェブサイトとモバイルゲームの利用に適用されます。",
+    "terms_points": [
+      "「カモメ便」は個人的な娯楽のために現状のまま提供されます。動作に努めますが、不具合がないことは保証しません。",
+      "ゲームおよびそのアートの逆解析・再配布・再販売はしないでください。",
+      "ゲーム内のコインや部品に現金価値はなく、交換や返金はできません。",
+      "「カモメ便」の物語・登場人物・アートは ipe studio の財産です。",
+      "ここにない事項は ipe studio 共通ポリシーに従います。"
+    ]
+  },
+  "zh-Hant": {
+    "updated": "最後更新",
+    "common": "閱讀 ipe studio 共通政策",
+    "privacy_intro": "《海鷗郵便》是一款單人遊戲。本頁用淺白的話說明應用程式與本網站如何處理你的資訊。",
+    "privacy_points": [
+      "遊戲可離線運作。不需要帳號，為了遊玩也不會收集你的姓名或電子郵件。",
+      "本網站與應用程式都沒有廣告，也沒有第三方追蹤腳本。",
+      "進度(已完成的航線、零件、金幣)存於你的裝置；在 iOS 上可能透過你自己的 iCloud 鍵值儲存同步。",
+      "選用的排行榜使用 Apple Game Center。你在那裡自選暱稱；不開啟排行榜就不會送出任何資料。",
+      "本網站不使用自己的 Cookie，也不載入外部資源。"
+    ],
+    "terms_intro": "本條款適用於你對 ipe studio 所提供的《海鷗郵便》網站與行動遊戲之使用。",
+    "terms_points": [
+      "《海鷗郵便》依現狀提供，供個人娛樂之用。我們盡力維持運作，但不保證毫無瑕疵。",
+      "請勿逆向工程、再散布或轉售本遊戲及其美術。",
+      "遊戲內的金幣與零件沒有現金價值，無法兌換或退款。",
+      "《海鷗郵便》的故事、角色與美術均屬 ipe studio 所有。",
+      "未盡事宜依 ipe studio 共通政策辦理。"
+    ]
+  },
+  "es": {
+    "updated": "Última actualización",
+    "common": "Leer la política común de ipe studio",
+    "privacy_intro": "Correo Gaviota · Vuelo postal isleño es un juego para un jugador. Esta página explica, en lenguaje sencillo, qué hacen la app y este sitio con tu información.",
+    "privacy_points": [
+      "El juego funciona sin conexión. No necesita cuenta y no recoge tu nombre ni tu correo para jugar.",
+      "Ni este sitio ni la app muestran anuncios ni ejecutan rastreadores de terceros.",
+      "El progreso (rutas superadas, piezas, monedas) se guarda en tu dispositivo; en iOS puede sincronizarse con tu propio almacén clave-valor de iCloud.",
+      "Las clasificaciones opcionales usan Apple Game Center. Eliges allí tu apodo; no se envía nada si no abres una tabla.",
+      "Este sitio no usa cookies propias ni carga recursos externos."
+    ],
+    "terms_intro": "Estos términos rigen tu uso del sitio y del juego móvil Correo Gaviota, ofrecidos por ipe studio.",
+    "terms_points": [
+      "Correo Gaviota se ofrece tal cual, para entretenimiento personal. Hacemos lo posible por mantenerlo en marcha, pero no prometemos que esté libre de fallos.",
+      "No hagas ingeniería inversa, ni redistribuyas o revendas el juego o su arte.",
+      "Las monedas y piezas del juego no tienen valor en efectivo y no se pueden cambiar ni reembolsar.",
+      "La historia, los personajes y el arte de Correo Gaviota son propiedad de ipe studio.",
+      "Para lo no cubierto aquí, se aplica la política común de ipe studio."
+    ]
+  },
+  "pt-BR": {
+    "updated": "Última atualização",
+    "common": "Ler a política comum da ipe studio",
+    "privacy_intro": "Correio Gaivota · Voo postal das ilhas é um jogo para um jogador. Esta página explica, em linguagem simples, o que o app e este site fazem com suas informações.",
+    "privacy_points": [
+      "O jogo funciona sem conexão. Não precisa de conta e não coleta seu nome nem e-mail para ser jogado.",
+      "Nem este site nem o app exibem anúncios ou rodam rastreadores de terceiros.",
+      "O progresso (rotas concluídas, peças, moedas) fica no seu aparelho; no iOS pode sincronizar pelo seu próprio armazenamento chave-valor do iCloud.",
+      "Os rankings opcionais usam o Apple Game Center. Você escolhe lá seu apelido; nada é enviado se você não abrir uma tabela.",
+      "Este site não usa cookies próprios nem carrega recursos externos."
+    ],
+    "terms_intro": "Estes termos regem seu uso do site e do jogo para celular Correio Gaivota, oferecidos pela ipe studio.",
+    "terms_points": [
+      "Correio Gaivota é oferecido como está, para entretenimento pessoal. Fazemos o possível para mantê-lo funcionando, mas não prometemos que seja livre de falhas.",
+      "Não faça engenharia reversa, nem redistribua ou revenda o jogo ou sua arte.",
+      "As moedas e peças do jogo não têm valor em dinheiro e não podem ser trocadas nem reembolsadas.",
+      "A história, os personagens e a arte de Correio Gaivota pertencem à ipe studio.",
+      "Para o que não estiver aqui, vale a política comum da ipe studio."
+    ]
+  },
+  "fr": {
+    "updated": "Dernière mise à jour",
+    "common": "Lire la politique commune d'ipe studio",
+    "privacy_intro": "Courrier Goéland · Vol postal des îles est un jeu solo. Cette page explique simplement ce que l'app et ce site font de vos informations.",
+    "privacy_points": [
+      "Le jeu fonctionne hors ligne. Il ne demande pas de compte et ne collecte ni votre nom ni votre e-mail pour être joué.",
+      "Ni ce site ni l'app n'affichent de publicité ni n'exécutent de traqueurs tiers.",
+      "La progression (tournées terminées, pièces, jetons) est enregistrée sur votre appareil ; sur iOS, elle peut se synchroniser via votre propre stockage clé-valeur iCloud.",
+      "Les classements optionnels utilisent Apple Game Center. Vous y choisissez un pseudo ; rien n'est envoyé si vous n'ouvrez pas un tableau.",
+      "Ce site n'utilise pas de cookies propres et ne charge aucune ressource externe."
+    ],
+    "terms_intro": "Ces conditions régissent votre usage du site et du jeu mobile Courrier Goéland, fournis par ipe studio.",
+    "terms_points": [
+      "Courrier Goéland est fourni en l'état, pour un divertissement personnel. Nous faisons de notre mieux pour le maintenir en marche, sans garantir l'absence de défauts.",
+      "Ne désassemblez pas, ne redistribuez pas et ne revendez pas le jeu ni ses illustrations.",
+      "Les jetons et pièces du jeu n'ont aucune valeur monétaire et ne sont ni échangeables ni remboursables.",
+      "L'histoire, les personnages et les illustrations de Courrier Goéland restent la propriété d'ipe studio.",
+      "Pour tout ce qui n'est pas traité ici, la politique commune d'ipe studio s'applique."
+    ]
+  },
+  "de": {
+    "updated": "Zuletzt aktualisiert",
+    "common": "Die gemeinsame Richtlinie von ipe studio lesen",
+    "privacy_intro": "Möwenpost · Inselflugpost ist ein Spiel für eine Person. Diese Seite erklärt in einfachen Worten, was die App und diese Website mit deinen Daten tun.",
+    "privacy_points": [
+      "Das Spiel läuft offline. Es braucht kein Konto und erhebt zum Spielen weder deinen Namen noch deine E-Mail.",
+      "Weder diese Seite noch die App zeigen Werbung oder laden Tracker Dritter.",
+      "Fortschritt (geschaffte Routen, Teile, Münzen) wird auf deinem Gerät gespeichert; auf iOS kann er über deinen eigenen iCloud-Schlüssel-Wert-Speicher abgeglichen werden.",
+      "Optionale Ranglisten nutzen Apple Game Center. Den Namen wählst du dort; ohne geöffnete Liste wird nichts gesendet.",
+      "Diese Website setzt keine eigenen Cookies und lädt keine externen Ressourcen."
+    ],
+    "terms_intro": "Diese Bedingungen gelten für deine Nutzung der Website und des Handyspiels Möwenpost von ipe studio.",
+    "terms_points": [
+      "Möwenpost wird wie besehen zur persönlichen Unterhaltung bereitgestellt. Wir bemühen uns, es am Laufen zu halten, versprechen aber keine Fehlerfreiheit.",
+      "Das Spiel und seine Grafik dürfen nicht zurückentwickelt, weitergegeben oder weiterverkauft werden.",
+      "Münzen und Teile im Spiel haben keinen Geldwert und sind weder tauschbar noch erstattungsfähig.",
+      "Geschichte, Figuren und Grafik von Möwenpost bleiben Eigentum von ipe studio.",
+      "Für alles hier nicht Geregelte gilt die gemeinsame Richtlinie von ipe studio."
+    ]
+  },
+  "id": {
+    "updated": "Terakhir diperbarui",
+    "common": "Baca kebijakan umum ipe studio",
+    "privacy_intro": "Pos Camar · Penerbangan pos antarpulau adalah gim untuk satu pemain. Halaman ini menjelaskan dengan bahasa sederhana apa yang dilakukan aplikasi dan situs ini terhadap informasimu.",
+    "privacy_points": [
+      "Gim berjalan luring. Tidak perlu akun dan tidak mengumpulkan nama atau surelmu untuk dimainkan.",
+      "Baik situs ini maupun aplikasinya tidak menampilkan iklan atau menjalankan pelacak pihak ketiga.",
+      "Progres (rute yang tuntas, komponen, koin) disimpan di perangkatmu; di iOS bisa tersinkron lewat penyimpanan kunci-nilai iCloud milikmu sendiri.",
+      "Papan peringkat opsional memakai Apple Game Center. Kau memilih nama panggilan di sana; tidak ada yang dikirim bila kau tidak membuka papan.",
+      "Situs ini tidak memakai kuki sendiri dan tidak memuat sumber daya luar."
+    ],
+    "terms_intro": "Ketentuan ini mengatur penggunaanmu atas situs dan gim seluler Pos Camar yang disediakan ipe studio.",
+    "terms_points": [
+      "Pos Camar disediakan apa adanya, untuk hiburan pribadi. Kami berusaha menjaganya berjalan, tetapi tidak menjanjikan bebas cacat.",
+      "Jangan membongkar balik, menyebarkan ulang, atau menjual ulang gim maupun gambarnya.",
+      "Koin dan komponen di dalam gim tidak bernilai uang dan tidak bisa ditukar atau dikembalikan.",
+      "Cerita, tokoh, dan gambar Pos Camar tetap milik ipe studio.",
+      "Untuk hal yang tidak diatur di sini, berlaku kebijakan umum ipe studio."
+    ]
+  },
+  "th": {
+    "updated": "อัปเดตล่าสุด",
+    "common": "อ่านนโยบายร่วมของ ipe studio",
+    "privacy_intro": "ไปรษณีย์นางนวล · บินส่งจดหมายข้ามเกาะ เป็นเกมเล่นคนเดียว หน้านี้อธิบายง่าย ๆ ว่าแอปและเว็บไซต์นี้ทำอะไรกับข้อมูลของคุณ",
+    "privacy_points": [
+      "เกมเล่นออฟไลน์ได้ ไม่ต้องมีบัญชี และไม่เก็บชื่อหรืออีเมลของคุณเพื่อเล่น",
+      "ทั้งเว็บไซต์และแอปไม่มีโฆษณา และไม่รันตัวติดตามของบุคคลที่สาม",
+      "ความคืบหน้า (เส้นทางที่ผ่าน ชิ้นส่วน เหรียญ) เก็บไว้ในอุปกรณ์ของคุณ บน iOS อาจซิงก์ผ่านที่เก็บคีย์-ค่าของ iCloud ของคุณเอง",
+      "ตารางอันดับแบบเลือกได้ใช้ Apple Game Center คุณตั้งชื่อเล่นที่นั่น และจะไม่มีการส่งข้อมูลหากคุณไม่เปิดตาราง",
+      "เว็บไซต์นี้ไม่ใช้คุกกี้ของตัวเองและไม่โหลดทรัพยากรภายนอก"
+    ],
+    "terms_intro": "ข้อกำหนดนี้ใช้กับการใช้เว็บไซต์และเกมบนมือถือไปรษณีย์นางนวลที่ ipe studio ให้บริการ",
+    "terms_points": [
+      "ไปรษณีย์นางนวลให้บริการตามสภาพ เพื่อความบันเทิงส่วนตัว เราพยายามทำให้ทำงานได้ แต่ไม่รับประกันว่าจะไม่มีข้อบกพร่อง",
+      "ห้ามทำวิศวกรรมย้อนกลับ แจกจ่ายซ้ำ หรือขายต่อเกมและงานศิลป์ของเกม",
+      "เหรียญและชิ้นส่วนในเกมไม่มีมูลค่าเป็นเงิน และแลกหรือขอคืนไม่ได้",
+      "เรื่องราว ตัวละคร และงานศิลป์ของไปรษณีย์นางนวลเป็นทรัพย์สินของ ipe studio",
+      "กรณีที่ไม่ได้ระบุไว้ในนี้ ให้ใช้นโยบายร่วมของ ipe studio"
+    ]
+  },
+  "vi": {
+    "updated": "Cập nhật lần cuối",
+    "common": "Đọc chính sách chung của ipe studio",
+    "privacy_intro": "Bưu Chính Hải Âu · Chuyến bay đưa thư nơi đảo xa là trò chơi một người. Trang này giải thích giản dị ứng dụng và trang web này làm gì với thông tin của bạn.",
+    "privacy_points": [
+      "Trò chơi chạy ngoại tuyến. Không cần tài khoản và không thu tên hay email của bạn để chơi.",
+      "Cả trang web lẫn ứng dụng đều không có quảng cáo và không chạy trình theo dõi của bên thứ ba.",
+      "Tiến trình (tuyến đã qua, linh kiện, xu) được lưu trên thiết bị của bạn; trên iOS có thể đồng bộ qua kho khóa-giá trị iCloud của chính bạn.",
+      "Bảng xếp hạng tùy chọn dùng Apple Game Center. Bạn tự chọn biệt danh ở đó; không có gì được gửi nếu bạn không mở bảng.",
+      "Trang web này không dùng cookie riêng và không tải tài nguyên bên ngoài."
+    ],
+    "terms_intro": "Các điều khoản này áp dụng cho việc bạn dùng trang web và trò chơi di động Bưu Chính Hải Âu do ipe studio cung cấp.",
+    "terms_points": [
+      "Bưu Chính Hải Âu được cung cấp nguyên trạng, cho mục đích giải trí cá nhân. Chúng tôi cố gắng giữ nó chạy, nhưng không hứa là không có lỗi.",
+      "Không dịch ngược, phát hành lại hay bán lại trò chơi cùng phần hình ảnh của nó.",
+      "Xu và linh kiện trong trò chơi không có giá trị tiền mặt và không thể đổi hay hoàn lại.",
+      "Câu chuyện, nhân vật và hình ảnh của Bưu Chính Hải Âu thuộc ipe studio.",
+      "Những gì không nêu ở đây áp dụng theo chính sách chung của ipe studio."
+    ]
+  },
+  "tr": {
+    "updated": "Son güncelleme",
+    "common": "ipe studio ortak politikasını oku",
+    "privacy_intro": "Martı Postası · Ada posta uçuşu tek kişilik bir oyundur. Bu sayfa, uygulamanın ve bu sitenin bilgilerinle ne yaptığını sade bir dille anlatır.",
+    "privacy_points": [
+      "Oyun çevrimdışı çalışır. Hesap gerekmez ve oynanması için adını ya da e-postanı toplamaz.",
+      "Ne bu site ne de uygulama reklam gösterir veya üçüncü taraf izleyici çalıştırır.",
+      "İlerleme (bitirilen hatlar, parçalar, paralar) cihazında saklanır; iOS'ta kendi iCloud anahtar-değer deposuyla eşitlenebilir.",
+      "İsteğe bağlı sıralamalar Apple Game Center kullanır. Takma adı orada sen seçersin; bir tabloyu açmazsan hiçbir şey gönderilmez.",
+      "Bu site kendi çerezlerini kullanmaz ve dış kaynak yüklemez."
+    ],
+    "terms_intro": "Bu koşullar, ipe studio'nun sunduğu Martı Postası sitesini ve mobil oyununu kullanımını kapsar.",
+    "terms_points": [
+      "Martı Postası, kişisel eğlence için olduğu gibi sunulur. Çalışır tutmak için elimizden geleni yaparız ama hatasız olduğunu garanti etmeyiz.",
+      "Oyunu ve görsellerini tersine mühendislikle çözme, yeniden dağıtma veya yeniden satma.",
+      "Oyundaki paralar ve parçalar nakit değeri taşımaz; değiştirilemez ve iade edilemez.",
+      "Martı Postası'nın hikâyesi, karakterleri ve görselleri ipe studio'nun malıdır.",
+      "Burada yer almayan konularda ipe studio ortak politikası geçerlidir."
+    ]
+  }
+}

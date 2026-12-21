@@ -1,0 +1,141 @@
+[
+  {
+    "slug": "grandfathers-sky-route",
+    "date": "2026-12-22",
+    "cover": "route",
+    "editions": {
+      "en": {
+        "title": "Grandfather's sky route",
+        "excerpt": "Why the Gull still flies the island mail, and what you inherit when you take the yoke.",
+        "body": [
+          "The first thing you learn in the Gull is that the sky is not empty. It is a road that someone else already flew — a line of landmarks, wind habits, and safe water, handed down one flight at a time.",
+          "Your grandfather charted four air routes across the archipelago: two front-island hops, the gull strait, and the long run out to the rainy far sea and the storm off Lighthouse Island. Each one is a memory of a delivery that had to get through.",
+          "Press, climb. Let go, glide down. Over every flag there is a choice — drop now, or line up the target band and take the perfect delivery that pays the most.",
+          "Repair the Gull with what the route pays you. A stronger engine, a bigger tank, and a better wing open the far islands, and the far islands hold the story's end.",
+          "This journal is where we note how the game is made — a short entry each time the route grows."
+        ]
+      },
+      "ko": {
+        "title": "할아버지의 하늘길",
+        "excerpt": "갈매기호가 아직도 섬 우편을 나르는 이유, 그리고 조종간을 잡으면 물려받는 것.",
+        "body": [
+          "갈매기호에서 처음 배우는 것은 하늘이 비어 있지 않다는 사실이에요. 그건 누군가 이미 날아 둔 길, 곧 랜드마크와 바람 버릇과 안전한 물길이 한 번의 비행마다 이어져 내려온 선입니다.",
+          "할아버지는 군도에 항로 네 개를 그어 두었어요. 앞바다 두 섬을 잇는 짧은 길, 갈매기 해협, 그리고 비 오는 먼바다를 지나 등대섬 폭풍으로 가는 긴 항로까지요. 그 하나하나가 꼭 배달되어야 했던 우편의 기억입니다.",
+          "누르면 오르고, 떼면 미끄러지듯 내려옵니다. 깃발 위마다 선택이 있어요 — 지금 떨어뜨릴지, 아니면 목표 띠를 겨냥해 가장 많이 주는 정확 배달을 노릴지.",
+          "항로가 준 돈으로 갈매기호를 고치세요. 더 센 엔진, 더 큰 연료통, 더 좋은 날개가 먼 섬을 열고, 먼 섬에는 이야기의 끝이 있습니다.",
+          "이 저널은 게임을 어떻게 만드는지 적어 두는 자리예요 — 항로가 자랄 때마다 짧은 글을 남깁니다."
+        ]
+      },
+      "ja": {
+        "title": "祖父の空の道",
+        "excerpt": "カモメ号が今も島の郵便を運ぶ理由、そして操縦桿を握ると受け継ぐもの。",
+        "body": [
+          "カモメ号で最初に学ぶのは、空は空っぽではないということ。誰かが先に飛んだ道——目印と風の癖と安全な水面が、一度の飛行ごとに受け継がれてきた線です。",
+          "祖父は群島に四本の航路を引きました。前浜の二つの島を結ぶ短い航路、カモメ海峡、そして雨の遠い海を越えて灯台島の嵐へ向かう長い航路まで。その一つひとつが、必ず届けねばならなかった郵便の記憶です。",
+          "押せば上り、離せば滑るように下がります。旗の上ではいつも選択があります——今落とすか、目標帯を狙って最も報われる正確投下を取るか。",
+          "航路が払うお金でカモメ号を直しましょう。強いエンジン、大きい燃料タンク、良い翼が遠い島を開き、その遠い島に物語の終わりがあります。",
+          "このジャーナルは作り方を書き留める場所です——航路が育つたびに短い記事を残します。"
+        ]
+      },
+      "zh-Hant": {
+        "title": "祖父的天空航線",
+        "excerpt": "海鷗號為何至今仍載運島上郵件，以及你握住操縱桿時所繼承的一切。",
+        "body": [
+          "在海鷗號上學到的第一件事，是天空並不空。那是一條前人已經飛過的路——一連串地標、風的習性與安全水域，隨著一次次飛行傳承下來。",
+          "祖父在群島之間畫下四條航線：兩段前島的短程、海鷗海峽，以及越過多雨的遠海、前往燈塔島風暴的長途。每一條，都是一次非得送達的投遞記憶。",
+          "按住上升，放手滑降。每一面旗子上方都是一個選擇——現在就投，或是對準目標帶，拿下報酬最高的精準投遞。",
+          "用航線付你的錢修好海鷗號。更強的引擎、更大的油箱、更好的機翼會打開遠方的島嶼，而遠方的島上藏著故事的結局。",
+          "這份日誌用來記錄遊戲是怎麼做的——每當航線成長，就留下一則短文。"
+        ]
+      },
+      "es": {
+        "title": "La ruta del cielo del abuelo",
+        "excerpt": "Por qué la Gaviota sigue volando el correo de las islas, y qué heredas al tomar los mandos.",
+        "body": [
+          "Lo primero que aprendes en la Gaviota es que el cielo no está vacío. Es un camino que otro ya voló: una línea de puntos de referencia, costumbres del viento y aguas seguras, transmitida vuelo a vuelo.",
+          "Tu abuelo trazó cuatro rutas por el archipiélago: dos saltos entre las islas de enfrente, el estrecho de las gaviotas, y la larga travesía hacia el mar lejano y lluvioso y la tormenta de la Isla del Faro. Cada una es el recuerdo de una entrega que tenía que llegar.",
+          "Pulsa, sube. Suelta, planea hacia abajo. Sobre cada bandera hay una elección: soltar ahora, o alinear la banda objetivo y lograr la entrega perfecta que más paga.",
+          "Repara la Gaviota con lo que paga la ruta. Un motor más fuerte, un depósito mayor y mejores alas abren las islas lejanas, y en ellas está el final de la historia.",
+          "Este diario es donde anotamos cómo se hace el juego: una entrada corta cada vez que la ruta crece."
+        ]
+      },
+      "pt-BR": {
+        "title": "A rota do céu do vovô",
+        "excerpt": "Por que a Gaivota ainda faz o correio das ilhas, e o que você herda ao assumir o comando.",
+        "body": [
+          "A primeira coisa que você aprende na Gaivota é que o céu não está vazio. É uma estrada que alguém já voou: uma linha de pontos de referência, manhas do vento e águas seguras, passada de voo em voo.",
+          "Seu avô traçou quatro rotas pelo arquipélago: dois saltos entre as ilhas da frente, o estreito das gaivotas e a longa travessia até o mar chuvoso e a tempestade da Ilha do Farol. Cada uma é a lembrança de uma entrega que precisava chegar.",
+          "Segure, suba. Solte, plane devagar para baixo. Sobre cada bandeira há uma escolha: soltar agora, ou alinhar a faixa-alvo e fazer a entrega perfeita que paga mais.",
+          "Conserte a Gaivota com o que a rota paga. Um motor mais forte, um tanque maior e asas melhores abrem as ilhas distantes, e nelas está o fim da história.",
+          "Este diário é onde anotamos como o jogo é feito: uma entrada curta a cada vez que a rota cresce."
+        ]
+      },
+      "fr": {
+        "title": "La route du ciel du grand-père",
+        "excerpt": "Pourquoi le Goéland porte encore le courrier des îles, et ce que vous héritez en prenant les commandes.",
+        "body": [
+          "La première chose qu'on apprend sur le Goéland, c'est que le ciel n'est pas vide. C'est une route que quelqu'un a déjà volée : une suite de repères, d'habitudes du vent et d'eaux sûres, transmise vol après vol.",
+          "Votre grand-père a tracé quatre tournées dans l'archipel : deux sauts entre les îles du devant, le détroit des mouettes, et la longue course vers la mer lointaine et pluvieuse et la tempête de l'Île du Phare. Chacune est le souvenir d'une livraison qui devait passer.",
+          "Appuyez, montez. Relâchez, plane doucement vers le bas. Au-dessus de chaque drapeau, un choix : larguer maintenant, ou viser la zone cible et réussir le largage parfait qui rapporte le plus.",
+          "Réparez le Goéland avec ce que paie la tournée. Un moteur plus fort, un plus grand réservoir et de meilleures ailes ouvrent les îles lointaines, et là se trouve la fin de l'histoire.",
+          "Ce journal est l'endroit où nous notons comment le jeu se fabrique : une courte entrée chaque fois que la route grandit."
+        ]
+      },
+      "de": {
+        "title": "Großvaters Himmelsroute",
+        "excerpt": "Warum die Möwe noch immer die Inselpost fliegt und was du erbst, wenn du das Steuer übernimmst.",
+        "body": [
+          "Das Erste, was du in der Möwe lernst, ist: der Himmel ist nicht leer. Er ist eine Straße, die schon jemand geflogen ist — eine Linie aus Landmarken, Windgewohnheiten und sicherem Wasser, von Flug zu Flug weitergegeben.",
+          "Dein Großvater hat vier Flugrouten durch den Archipel gezogen: zwei Sprünge zwischen den vorgelagerten Inseln, die Möwenstraße und der lange Lauf hinaus zum regnerischen fernen Meer und zum Sturm bei der Leuchtturminsel. Jede ist die Erinnerung an eine Lieferung, die ankommen musste.",
+          "Drücken, steigen. Loslassen, sanft sinken. Über jeder Flagge steht eine Wahl: jetzt abwerfen, oder das Zielband anvisieren und den perfekten Abwurf nehmen, der am meisten einbringt.",
+          "Repariere die Möwe mit dem, was die Route einbringt. Ein stärkerer Motor, ein größerer Tank und bessere Flügel öffnen die fernen Inseln, und dort liegt das Ende der Geschichte.",
+          "Dieses Journal notiert, wie das Spiel entsteht — ein kurzer Eintrag, jedes Mal, wenn die Route wächst."
+        ]
+      },
+      "id": {
+        "title": "Rute langit kakek",
+        "excerpt": "Kenapa Camar masih terbang membawa pos antarpulau, dan apa yang kau warisi saat memegang kemudi.",
+        "body": [
+          "Hal pertama yang kau pelajari di Camar adalah langit tidaklah kosong. Ia jalan yang sudah pernah diterbangi orang lain — deretan penanda, kebiasaan angin, dan air yang aman, diwariskan dari satu penerbangan ke penerbangan berikutnya.",
+          "Kakekmu menarik empat rute melintasi kepulauan: dua lompatan pulau depan, selat camar, dan perjalanan panjang ke laut jauh yang hujan dan badai di Pulau Mercusuar. Tiap rute adalah kenangan pengantaran yang harus sampai.",
+          "Tahan, naik. Lepas, meluncur turun. Di atas tiap bendera ada pilihan — jatuhkan sekarang, atau bidik pita sasaran dan ambil pengantaran sempurna yang paling menguntungkan.",
+          "Perbaiki Camar dengan upah dari rute. Mesin lebih kuat, tangki lebih besar, dan sayap lebih baik membuka pulau-pulau jauh, dan di sanalah akhir ceritanya.",
+          "Jurnal ini tempat kami mencatat bagaimana gim ini dibuat — satu tulisan pendek tiap kali rute bertambah."
+        ]
+      },
+      "th": {
+        "title": "เส้นทางท้องฟ้าของปู่",
+        "excerpt": "ทำไมนางนวลยังบินส่งไปรษณีย์ข้ามเกาะ และคุณได้รับมรดกอะไรเมื่อจับคันบังคับ",
+        "body": [
+          "สิ่งแรกที่ได้เรียนบนนางนวลคือท้องฟ้าไม่ได้ว่างเปล่า มันคือถนนที่คนอื่นบินมาก่อน — แนวของจุดสังเกต นิสัยของลม และผืนน้ำที่ปลอดภัย ส่งต่อกันมาทีละเที่ยวบิน",
+          "ปู่ของคุณลากเส้นทางบินสี่เส้นผ่านหมู่เกาะ ทั้งสองช่วงสั้นระหว่างเกาะหน้า ช่องแคบนางนวล และเที่ยวยาวออกไปยังทะเลไกลที่ฝนตกและพายุที่เกาะประภาคาร แต่ละเส้นคือความทรงจำของการส่งที่ต้องไปถึง",
+          "กด ไต่ขึ้น ปล่อย ร่อนลง เหนือธงทุกผืนมีทางเลือก — ปล่อยเดี๋ยวนี้ หรือเล็งแถบเป้าหมายและเอาการส่งที่แม่นยำซึ่งให้มากที่สุด",
+          "ซ่อมนางนวลด้วยเงินที่เส้นทางจ่ายให้ เครื่องยนต์ที่แรงขึ้น ถังที่ใหญ่ขึ้น และปีกที่ดีขึ้นเปิดเกาะไกลออกไป และที่นั่นมีตอนจบของเรื่อง",
+          "บันทึกนี้คือที่ที่เราจดว่าเกมทำขึ้นอย่างไร — เรื่องสั้นหนึ่งชิ้นทุกครั้งที่เส้นทางเติบโต"
+        ]
+      },
+      "vi": {
+        "title": "Đường trời của ông",
+        "excerpt": "Vì sao Hải Âu vẫn bay tuyến thư nơi đảo xa, và bạn thừa hưởng gì khi cầm cần lái.",
+        "body": [
+          "Điều đầu tiên bạn học trên Hải Âu là bầu trời không hề trống. Đó là con đường ai đó đã bay trước — một chuỗi mốc, thói quen của gió và vùng nước an toàn, truyền lại qua từng chuyến bay.",
+          "Ông bạn đã vạch bốn tuyến qua quần đảo: hai chặng giữa các đảo gần, eo biển hải âu, và chuyến dài ra biển xa mưa gió cùng cơn bão ở Đảo Hải Đăng. Mỗi tuyến là ký ức về một chuyến giao buộc phải tới nơi.",
+          "Nhấn, bay lên. Thả, hạ xuống. Trên mỗi ngọn cờ có một lựa chọn — thả ngay, hay nhắm dải mục tiêu và giành chuyến giao hoàn hảo trả nhiều nhất.",
+          "Sửa Hải Âu bằng tiền tuyến bay trả. Động cơ mạnh hơn, bình xăng lớn hơn và đôi cánh tốt hơn mở ra những đảo xa, và ở đó là đoạn kết của câu chuyện.",
+          "Nhật ký này là nơi chúng tôi ghi lại cách làm ra trò chơi — một mẩu ngắn mỗi khi tuyến bay lớn thêm."
+        ]
+      },
+      "tr": {
+        "title": "Dedemin gök rotası",
+        "excerpt": "Martı ada postasını neden hâlâ uçuruyor ve dümene geçince neyi devralıyorsun.",
+        "body": [
+          "Martı'da öğrendiğin ilk şey gökyüzünün boş olmadığıdır. O, başkasının çoktan uçtuğu bir yoldur — bir dizi yer imi, rüzgâr alışkanlığı ve güvenli su, uçuştan uçuşa aktarılmış.",
+          "Deden takımadalar boyunca dört hat çizdi: ön adalar arasında iki kısa atlayış, martı boğazı ve yağmurlu uzak denize ve Deniz Feneri Adası'nın fırtınasına giden uzun yol. Her biri, mutlaka ulaşması gereken bir teslimatın hatırasıdır.",
+          "Bas, yüksel. Bırak, süzülerek in. Her bayrağın üzerinde bir seçim vardır — şimdi bırak, ya da hedef şeridi hizalayıp en çok kazandıran kusursuz teslimatı al.",
+          "Martı'yı hattın ödediğiyle onar. Daha güçlü motor, daha büyük depo ve daha iyi kanatlar uzak adaları açar; hikâyenin sonu da oralardadır.",
+          "Bu günlük, oyunun nasıl yapıldığını not ettiğimiz yerdir — hat her büyüdüğünde kısa bir yazı."
+        ]
+      }
+    }
+  }
+]

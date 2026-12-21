@@ -1,0 +1,710 @@
+{
+  "en": {
+    "name": "Gullpost",
+    "tagline": "Island Mail Flight",
+    "hero": "Press to climb. Let go to land.",
+    "description": "You inherit your grandfather's old seaplane and his island mail route. Hold the screen to climb and release to glide down as fuel drains. Drop each parcel over the flag, then settle onto the water between the buoys to finish a delivery. Money from the route repairs the Gull — a better engine, tank, and wings let you reach farther islands. No ads, no timers to buy, and it plays offline.",
+    "palette": [
+      "Sky",
+      "Sea",
+      "Island"
+    ],
+    "route": "Four air routes",
+    "how": "How to play",
+    "rules": [
+      "Hold anywhere to climb; release to glide down slowly.",
+      "Over a flag, tap Drop to send a parcel down on a chute.",
+      "Land on the water between the buoys at a safe speed."
+    ],
+    "support": "Support",
+    "soon": "Coming soon",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "contact": "Contact us",
+    "supportText": "Tell us what happened, along with your device model and app version.",
+    "faq": "Frequently asked questions",
+    "offlineQ": "Can I play offline?",
+    "offlineA": "Yes. The mobile game works offline and has no ads.",
+    "landingQ": "Why did my flight fail?",
+    "landingA": "You run out of fuel, touch the storm clouds, or come down outside the buoys, or too fast between them.",
+    "playIntro": "Everything you need for one mail flight — climb, drop, and settle onto the water.",
+    "steps": [
+      "Hold anywhere on the screen and the Gull climbs. Release and it glides down slowly; fuel drains the whole time.",
+      "Fly toward the flag for this stop. Wind, gull flocks, and storm clouds can push you off course.",
+      "Over the flag, tap Drop to release one parcel. A chute opens and it drifts down toward the target band.",
+      "Settle onto the water between the buoys at a safe speed to finish the route.",
+      "Spend your delivery pay on the engine, fuel tank, wings, and mail bag to reach farther islands."
+    ],
+    "scoring": "How a flight ends",
+    "batch": "Result",
+    "points": "What it means",
+    "rows": [
+      [
+        "Perfect drop",
+        "The parcel lands in the centre of the target band."
+      ],
+      [
+        "Safe landing",
+        "You settle between the buoys under the safe speed."
+      ],
+      [
+        "Retry",
+        "Fly again right away — you always keep a little repair money."
+      ]
+    ],
+    "appTitle": "Getting the app",
+    "appText": "The iOS and Android app is being prepared for TestFlight testing. There is no store link yet, and the game can’t be played in the browser.",
+    "home": "Game overview",
+    "journal": "Journal",
+    "missing": "This page couldn’t be found."
+  },
+  "ko": {
+    "name": "갈매기 우편",
+    "tagline": "섬마을 우편 비행",
+    "hero": "누르면 오르고, 떼면 내려앉아요.",
+    "description": "할아버지가 남긴 낡은 수상비행기와 섬 우편 항로를 물려받았어요. 화면을 누르고 있으면 오르고, 떼면 천천히 미끄러지듯 내려옵니다. 깃발 위에서 소포를 떨어뜨리고, 부표 사이 바다에 내려앉으면 배달 하나가 끝나요. 항로에서 번 돈으로 갈매기호의 엔진·연료통·날개를 고치면 더 먼 섬까지 날 수 있습니다. 광고도, 시간을 사는 결제도 없고, 오프라인에서도 플레이할 수 있어요.",
+    "palette": [
+      "하늘",
+      "바다",
+      "섬"
+    ],
+    "route": "항로 네 개",
+    "how": "노는 법",
+    "rules": [
+      "화면 아무 곳이나 누르고 있으면 올라가고, 떼면 천천히 내려와요.",
+      "깃발 위에서 「투하」를 누르면 소포가 낙하산을 펴고 내려갑니다.",
+      "부표 사이 바다에 안전한 속도로 내려앉으면 항로가 끝나요."
+    ],
+    "support": "지원",
+    "soon": "곧 출시",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "contact": "문의",
+    "supportText": "어떤 문제가 있었는지 기기 모델과 앱 버전과 함께 알려 주세요.",
+    "faq": "자주 묻는 질문",
+    "offlineQ": "오프라인에서도 플레이할 수 있나요?",
+    "offlineA": "네. 모바일 게임은 오프라인으로 플레이할 수 있고 광고가 없습니다.",
+    "landingQ": "왜 비행에 실패했나요?",
+    "landingA": "연료가 바닥나거나, 폭풍 구름에 닿거나, 부표 밖에 또는 너무 빠르게 내려앉으면 실패입니다.",
+    "playIntro": "비행 한 번에 필요한 것을 모았어요 — 오르고, 투하하고, 바다에 내려앉기.",
+    "steps": [
+      "화면 아무 곳이나 누르고 있으면 갈매기호가 올라갑니다. 떼면 천천히 내려오고, 연료는 계속 줄어요.",
+      "이번 정류장의 깃발을 향해 납니다. 바람·갈매기 떼·폭풍 구름이 진로를 밀어낼 수 있어요.",
+      "깃발 위에서 「투하」를 누르면 소포 하나가 낙하산을 펴고 목표 띠로 내려갑니다.",
+      "부표 사이 바다에 안전한 속도로 내려앉으면 항로가 끝납니다.",
+      "배달 수당으로 엔진·연료통·날개·우편 가방을 고치면 더 먼 섬까지 날 수 있어요."
+    ],
+    "scoring": "비행이 끝나는 방식",
+    "batch": "결과",
+    "points": "뜻",
+    "rows": [
+      [
+        "정확 배달",
+        "소포가 목표 띠 한가운데에 내려앉았어요."
+      ],
+      [
+        "안전 착수",
+        "안전 속도 이하로 부표 사이에 내려앉았어요."
+      ],
+      [
+        "다시 날기",
+        "곧바로 다시 납니다 — 수리비는 조금씩 남아요."
+      ]
+    ],
+    "appTitle": "앱 소식",
+    "appText": "iOS·Android 앱은 TestFlight 테스트를 준비하고 있어요. 아직 스토어 링크가 없고, 브라우저에서는 플레이할 수 없습니다.",
+    "home": "게임 소개",
+    "journal": "저널",
+    "missing": "페이지를 찾을 수 없어요."
+  },
+  "ja": {
+    "name": "カモメ便",
+    "tagline": "島の郵便飛行",
+    "hero": "押せば上り、離せば着水。",
+    "description": "祖父が遺した古い水上機と、島々の郵便航路を受け継ぎます。画面を押している間は上昇し、離すとゆっくり滑るように下降します。旗の上で小包を落とし、ブイの間の海面に着水すれば配達は完了。航路で稼いだお金でカモメ号のエンジン・燃料タンク・翼を直せば、もっと遠い島まで飛べます。広告も課金もなく、オフラインでも遊べます。",
+    "palette": [
+      "空",
+      "海",
+      "島"
+    ],
+    "route": "全4航路",
+    "how": "遊び方",
+    "rules": [
+      "画面のどこでも押し続けると上昇し、離すとゆっくり下降します。",
+      "旗の上で「投下」を押すと、小包がパラシュートで降りていきます。",
+      "ブイの間の海面に安全な速さで着水すれば航路クリアです。"
+    ],
+    "support": "サポート",
+    "soon": "近日公開",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "contact": "お問い合わせ",
+    "supportText": "起きたことを、端末の機種とアプリのバージョンと一緒にお知らせください。",
+    "faq": "よくある質問",
+    "offlineQ": "オフラインでも遊べますか？",
+    "offlineA": "はい。モバイル版はオフラインで遊べ、広告もありません。",
+    "landingQ": "なぜフライトに失敗したのですか？",
+    "landingA": "燃料が尽きる、嵐の雲に触れる、ブイの外に、または速すぎて着水すると失敗です。",
+    "playIntro": "1回の郵便飛行に必要なこと — 上昇、投下、そして海面への着水。",
+    "steps": [
+      "画面のどこでも押し続けるとカモメ号が上昇します。離すとゆっくり下降し、燃料はずっと減り続けます。",
+      "今回の停車地の旗に向かって飛びます。風・カモメの群れ・嵐の雲が進路を押し流すことがあります。",
+      "旗の上で「投下」を押すと小包が1つパラシュートを開き、目標帯へ降りていきます。",
+      "ブイの間の海面に安全な速さで着水すると航路が終わります。",
+      "配達の報酬でエンジン・燃料タンク・翼・郵便かばんを直すと、もっと遠い島まで飛べます。"
+    ],
+    "scoring": "フライトの終わり方",
+    "batch": "結果",
+    "points": "意味",
+    "rows": [
+      [
+        "正確投下",
+        "小包が目標帯の真ん中に落ちました。"
+      ],
+      [
+        "安全着水",
+        "安全速度以下でブイの間に着水しました。"
+      ],
+      [
+        "再挑戦",
+        "すぐにもう一度飛べます — 修理費は少し残ります。"
+      ]
+    ],
+    "appTitle": "アプリについて",
+    "appText": "iOS・Android アプリは TestFlight テストを準備中です。まだストアのリンクはなく、ブラウザでは遊べません。",
+    "home": "ゲーム概要",
+    "journal": "ジャーナル",
+    "missing": "ページが見つかりませんでした。"
+  },
+  "zh-Hant": {
+    "name": "海鷗郵便",
+    "tagline": "島嶼郵遞飛行",
+    "hero": "按住上升，放手著水。",
+    "description": "你接下祖父留下的老舊水上飛機，以及他的群島郵遞航線。按住螢幕就會上升，放手便緩緩滑降。在旗子上方投下包裹，再於浮標之間的水面著水，一趟投遞就完成了。用航線賺來的錢修好海鷗號的引擎、油箱與機翼，就能飛往更遠的島嶼。沒有廣告、沒有付費計時，離線也能玩。",
+    "palette": [
+      "天空",
+      "海洋",
+      "島嶼"
+    ],
+    "route": "四條航線",
+    "how": "玩法",
+    "rules": [
+      "按住畫面任何地方就會上升，放手便緩緩下降。",
+      "在旗子上方按下「投遞」，包裹就會張開降落傘落下。",
+      "在浮標之間的水面以安全速度著水，航線即完成。"
+    ],
+    "support": "支援",
+    "soon": "即將推出",
+    "privacy": "隱私權政策",
+    "terms": "使用條款",
+    "contact": "聯絡我們",
+    "supportText": "請告訴我們發生了什麼事，並附上裝置型號與應用程式版本。",
+    "faq": "常見問題",
+    "offlineQ": "可以離線遊玩嗎？",
+    "offlineA": "可以。行動版遊戲可離線遊玩，而且沒有廣告。",
+    "landingQ": "為什麼飛行失敗了？",
+    "landingA": "燃料耗盡、碰到暴風雲，或在浮標之外、或以過快速度著水，都會失敗。",
+    "playIntro": "一趟郵遞飛行所需的全部 — 上升、投遞，然後著水。",
+    "steps": [
+      "按住畫面任何地方，海鷗號就會上升。放手則緩緩下降，燃料會持續消耗。",
+      "朝本趟停靠點的旗子飛去。風、海鷗群與暴風雲都可能把你推離航向。",
+      "在旗子上方按下「投遞」，一個包裹會張開降落傘，朝目標帶落下。",
+      "在浮標之間的水面以安全速度著水，航線就結束了。",
+      "把投遞賺來的報酬用在引擎、油箱、機翼與郵袋上，就能飛往更遠的島嶼。"
+    ],
+    "scoring": "飛行如何結束",
+    "batch": "結果",
+    "points": "意義",
+    "rows": [
+      [
+        "精準投遞",
+        "包裹落在目標帶的正中央。"
+      ],
+      [
+        "安全著水",
+        "你在安全速度以下於浮標之間著水。"
+      ],
+      [
+        "再飛一次",
+        "立刻再飛一趟 — 總會留下一點修理費。"
+      ]
+    ],
+    "appTitle": "關於應用程式",
+    "appText": "iOS 與 Android 應用程式正在準備 TestFlight 測試。目前還沒有商店連結，也無法在瀏覽器中遊玩。",
+    "home": "遊戲簡介",
+    "journal": "日誌",
+    "missing": "找不到這個頁面。"
+  },
+  "es": {
+    "name": "Correo Gaviota",
+    "tagline": "Vuelo postal isleño",
+    "hero": "Pulsa para subir. Suelta para amarar.",
+    "description": "Heredas el viejo hidroavión de tu abuelo y su ruta postal por las islas. Mantén pulsada la pantalla para subir y suelta para planear hacia abajo mientras se gasta el combustible. Deja caer cada paquete sobre la bandera y luego amara entre las boyas para completar una entrega. El dinero de la ruta repara la Gaviota: un mejor motor, depósito y alas te llevan a islas más lejanas. Sin anuncios, sin pagar por tiempo y se juega sin conexión.",
+    "palette": [
+      "Cielo",
+      "Mar",
+      "Isla"
+    ],
+    "route": "Cuatro rutas",
+    "how": "Cómo jugar",
+    "rules": [
+      "Mantén pulsada cualquier parte para subir; suelta para planear hacia abajo.",
+      "Sobre una bandera, pulsa Soltar para lanzar un paquete con paracaídas.",
+      "Amara entre las boyas a una velocidad segura."
+    ],
+    "support": "Soporte",
+    "soon": "Próximamente",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
+    "contact": "Contacto",
+    "supportText": "Cuéntanos qué pasó, junto con el modelo de tu dispositivo y la versión de la app.",
+    "faq": "Preguntas frecuentes",
+    "offlineQ": "¿Puedo jugar sin conexión?",
+    "offlineA": "Sí. El juego móvil funciona sin conexión y no tiene anuncios.",
+    "landingQ": "¿Por qué falló mi vuelo?",
+    "landingA": "Te quedas sin combustible, tocas las nubes de tormenta, o amaras fuera de las boyas o demasiado rápido entre ellas.",
+    "playIntro": "Todo lo que necesitas para un vuelo postal: subir, soltar y amarar.",
+    "steps": [
+      "Mantén pulsada la pantalla y la Gaviota sube. Al soltar, planea hacia abajo despacio; el combustible baja todo el tiempo.",
+      "Vuela hacia la bandera de esta parada. El viento, las bandadas de gaviotas y las nubes de tormenta pueden desviarte.",
+      "Sobre la bandera, pulsa Soltar para lanzar un paquete. Se abre un paracaídas y baja hacia la banda objetivo.",
+      "Amara entre las boyas a una velocidad segura para terminar la ruta.",
+      "Gasta lo que ganas en el motor, el depósito, las alas y la bolsa de correo para llegar a islas más lejanas."
+    ],
+    "scoring": "Cómo termina un vuelo",
+    "batch": "Resultado",
+    "points": "Qué significa",
+    "rows": [
+      [
+        "Lanzamiento perfecto",
+        "El paquete cae en el centro de la banda objetivo."
+      ],
+      [
+        "Amerizaje seguro",
+        "Amaras entre las boyas por debajo de la velocidad segura."
+      ],
+      [
+        "Reintentar",
+        "Vuelas otra vez de inmediato — siempre conservas algo de dinero para reparaciones."
+      ]
+    ],
+    "appTitle": "Conseguir la app",
+    "appText": "La app para iOS y Android se está preparando para pruebas en TestFlight. Aún no hay enlace a la tienda y no se puede jugar en el navegador.",
+    "home": "Resumen del juego",
+    "journal": "Diario",
+    "missing": "No se encontró esta página."
+  },
+  "pt-BR": {
+    "name": "Correio Gaivota",
+    "tagline": "Voo postal das ilhas",
+    "hero": "Segure para subir. Solte para pousar.",
+    "description": "Você herda o velho hidroavião do seu avô e a rota postal das ilhas. Segure a tela para subir e solte para planar devagar enquanto o combustível acaba. Solte cada encomenda sobre a bandeira e depois pouse na água entre as boias para concluir uma entrega. O dinheiro da rota conserta a Gaivota — motor, tanque e asas melhores levam você a ilhas mais distantes. Sem anúncios, sem pagar por tempo e funciona sem conexão.",
+    "palette": [
+      "Céu",
+      "Mar",
+      "Ilha"
+    ],
+    "route": "Quatro rotas",
+    "how": "Como jogar",
+    "rules": [
+      "Segure em qualquer lugar para subir; solte para planar devagar para baixo.",
+      "Sobre uma bandeira, toque em Soltar para lançar uma encomenda de paraquedas.",
+      "Pouse na água entre as boias a uma velocidade segura."
+    ],
+    "support": "Suporte",
+    "soon": "Em breve",
+    "privacy": "Política de privacidade",
+    "terms": "Termos de uso",
+    "contact": "Fale conosco",
+    "supportText": "Conte o que aconteceu, junto com o modelo do aparelho e a versão do app.",
+    "faq": "Perguntas frequentes",
+    "offlineQ": "Posso jogar sem conexão?",
+    "offlineA": "Sim. O jogo para celular funciona sem conexão e não tem anúncios.",
+    "landingQ": "Por que meu voo falhou?",
+    "landingA": "O combustível acaba, você toca as nuvens de tempestade, ou pousa fora das boias, ou rápido demais entre elas.",
+    "playIntro": "Tudo o que você precisa para um voo postal — subir, soltar e pousar na água.",
+    "steps": [
+      "Segure em qualquer lugar da tela e a Gaivota sobe. Ao soltar, ela plana devagar para baixo; o combustível cai o tempo todo.",
+      "Voe até a bandeira desta parada. Vento, bandos de gaivotas e nuvens de tempestade podem tirar você do rumo.",
+      "Sobre a bandeira, toque em Soltar para lançar uma encomenda. O paraquedas abre e ela desce até a faixa-alvo.",
+      "Pouse na água entre as boias a uma velocidade segura para terminar a rota.",
+      "Gaste o que ganha no motor, no tanque, nas asas e na bolsa de correio para chegar a ilhas mais distantes."
+    ],
+    "scoring": "Como um voo termina",
+    "batch": "Resultado",
+    "points": "O que significa",
+    "rows": [
+      [
+        "Entrega perfeita",
+        "A encomenda cai no centro da faixa-alvo."
+      ],
+      [
+        "Pouso seguro",
+        "Você pousa entre as boias abaixo da velocidade segura."
+      ],
+      [
+        "Tentar de novo",
+        "Você voa outra vez na hora — sempre guarda um pouco de dinheiro para consertos."
+      ]
+    ],
+    "appTitle": "Baixar o app",
+    "appText": "O app para iOS e Android está sendo preparado para testes no TestFlight. Ainda não há link da loja e não dá para jogar no navegador.",
+    "home": "Visão do jogo",
+    "journal": "Diário",
+    "missing": "Não foi possível encontrar esta página."
+  },
+  "fr": {
+    "name": "Courrier Goéland",
+    "tagline": "Vol postal des îles",
+    "hero": "Appuyez pour monter. Relâchez pour amerrir.",
+    "description": "Vous héritez du vieil hydravion de votre grand-père et de sa tournée postale des îles. Maintenez l'écran pour monter et relâchez pour planer doucement vers le bas pendant que le carburant baisse. Lâchez chaque colis au-dessus du drapeau, puis amerrissez entre les bouées pour terminer une livraison. L'argent de la tournée répare le Goéland : un meilleur moteur, réservoir et des ailes vous mènent vers des îles plus lointaines. Sans publicité, sans payer de temps, et jouable hors ligne.",
+    "palette": [
+      "Ciel",
+      "Mer",
+      "Île"
+    ],
+    "route": "Quatre tournées",
+    "how": "Comment jouer",
+    "rules": [
+      "Maintenez l'écran pour monter ; relâchez pour planer doucement vers le bas.",
+      "Au-dessus d'un drapeau, touchez « Larguer » pour lâcher un colis en parachute.",
+      "Amerrissez entre les bouées à une vitesse sûre."
+    ],
+    "support": "Assistance",
+    "soon": "Bientôt disponible",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "contact": "Nous contacter",
+    "supportText": "Dites-nous ce qui s'est passé, avec le modèle de votre appareil et la version de l'app.",
+    "faq": "Questions fréquentes",
+    "offlineQ": "Puis-je jouer hors ligne ?",
+    "offlineA": "Oui. Le jeu mobile fonctionne hors ligne et ne contient pas de publicité.",
+    "landingQ": "Pourquoi mon vol a-t-il échoué ?",
+    "landingA": "Vous tombez en panne de carburant, touchez les nuages d'orage, ou amerrissez hors des bouées, ou trop vite entre elles.",
+    "playIntro": "Tout ce qu'il faut pour un vol postal : monter, larguer et amerrir.",
+    "steps": [
+      "Maintenez l'écran et le Goéland monte. En relâchant, il plane doucement vers le bas ; le carburant baisse sans arrêt.",
+      "Volez vers le drapeau de cet arrêt. Le vent, les nuées de mouettes et les nuages d'orage peuvent vous dévier.",
+      "Au-dessus du drapeau, touchez « Larguer » pour lâcher un colis. Un parachute s'ouvre et il descend vers la zone cible.",
+      "Amerrissez entre les bouées à une vitesse sûre pour terminer la tournée.",
+      "Dépensez votre paie en moteur, réservoir, ailes et sacoche pour atteindre des îles plus lointaines."
+    ],
+    "scoring": "Comment se termine un vol",
+    "batch": "Résultat",
+    "points": "Ce que cela veut dire",
+    "rows": [
+      [
+        "Largage parfait",
+        "Le colis tombe au centre de la zone cible."
+      ],
+      [
+        "Amerrissage sûr",
+        "Vous vous posez entre les bouées sous la vitesse sûre."
+      ],
+      [
+        "Réessayer",
+        "Vous repartez aussitôt — il vous reste toujours un peu d'argent de réparation."
+      ]
+    ],
+    "appTitle": "Obtenir l'app",
+    "appText": "L'app iOS et Android est en préparation pour les tests TestFlight. Il n'y a pas encore de lien vers la boutique, et le jeu ne se joue pas dans le navigateur.",
+    "home": "Présentation du jeu",
+    "journal": "Journal",
+    "missing": "Cette page est introuvable."
+  },
+  "de": {
+    "name": "Möwenpost",
+    "tagline": "Inselflugpost",
+    "hero": "Drücken zum Steigen. Loslassen zum Wassern.",
+    "description": "Du erbst das alte Wasserflugzeug deines Großvaters und seine Postroute über die Inseln. Halte den Bildschirm gedrückt, um zu steigen, und lass los, um sanft zu sinken, während der Treibstoff zur Neige geht. Wirf jedes Paket über der Flagge ab und wassere dann zwischen den Bojen, um eine Lieferung abzuschließen. Das Geld der Route repariert die Möwe: ein besserer Motor, Tank und Flügel bringen dich zu ferneren Inseln. Keine Werbung, kein Zeitticket und offline spielbar.",
+    "palette": [
+      "Himmel",
+      "Meer",
+      "Insel"
+    ],
+    "route": "Vier Flugrouten",
+    "how": "Spielanleitung",
+    "rules": [
+      "Halte den Bildschirm gedrückt, um zu steigen; lass los, um sanft zu sinken.",
+      "Über einer Flagge tippe auf „Abwerfen“, um ein Paket am Fallschirm abzuwerfen.",
+      "Wassere zwischen den Bojen mit sicherer Geschwindigkeit."
+    ],
+    "support": "Hilfe",
+    "soon": "Demnächst",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "contact": "Kontakt",
+    "supportText": "Sag uns, was passiert ist, zusammen mit deinem Gerätemodell und der App-Version.",
+    "faq": "Häufige Fragen",
+    "offlineQ": "Kann ich offline spielen?",
+    "offlineA": "Ja. Das Handyspiel funktioniert offline und hat keine Werbung.",
+    "landingQ": "Warum ist mein Flug gescheitert?",
+    "landingA": "Der Treibstoff geht aus, du berührst die Sturmwolken, oder du wasserst außerhalb der Bojen oder zu schnell zwischen ihnen.",
+    "playIntro": "Alles für einen Postflug — steigen, abwerfen und auf dem Wasser landen.",
+    "steps": [
+      "Halte den Bildschirm gedrückt und die Möwe steigt. Beim Loslassen sinkt sie sanft; der Treibstoff nimmt die ganze Zeit ab.",
+      "Fliege zur Flagge dieses Stopps. Wind, Möwenschwärme und Sturmwolken können dich abdrängen.",
+      "Über der Flagge tippe auf „Abwerfen“, um ein Paket loszulassen. Ein Fallschirm öffnet sich und es sinkt zum Zielband.",
+      "Wassere zwischen den Bojen mit sicherer Geschwindigkeit, um die Route zu beenden.",
+      "Gib deinen Lohn für Motor, Tank, Flügel und Posttasche aus, um fernere Inseln zu erreichen."
+    ],
+    "scoring": "Wie ein Flug endet",
+    "batch": "Ergebnis",
+    "points": "Bedeutung",
+    "rows": [
+      [
+        "Perfekter Abwurf",
+        "Das Paket landet in der Mitte des Zielbands."
+      ],
+      [
+        "Sichere Wasserung",
+        "Du wasserst zwischen den Bojen unter der sicheren Geschwindigkeit."
+      ],
+      [
+        "Nochmal",
+        "Du fliegst sofort wieder — ein wenig Reparaturgeld bleibt immer."
+      ]
+    ],
+    "appTitle": "Die App",
+    "appText": "Die iOS- und Android-App wird für TestFlight-Tests vorbereitet. Es gibt noch keinen Store-Link, und im Browser lässt sich das Spiel nicht spielen.",
+    "home": "Spielübersicht",
+    "journal": "Journal",
+    "missing": "Diese Seite wurde nicht gefunden."
+  },
+  "id": {
+    "name": "Pos Camar",
+    "tagline": "Penerbangan pos antarpulau",
+    "hero": "Tahan untuk naik. Lepas untuk mendarat.",
+    "description": "Kau mewarisi pesawat amfibi tua milik kakekmu dan rute pos antarpulau. Tahan layar untuk naik dan lepaskan untuk meluncur turun perlahan selagi bahan bakar berkurang. Jatuhkan tiap paket di atas bendera, lalu mendarat di air di antara pelampung untuk menyelesaikan satu pengantaran. Uang dari rute memperbaiki Camar: mesin, tangki, dan sayap yang lebih baik membawamu ke pulau yang lebih jauh. Tanpa iklan, tanpa bayar waktu, dan bisa dimainkan luring.",
+    "palette": [
+      "Langit",
+      "Laut",
+      "Pulau"
+    ],
+    "route": "Empat rute",
+    "how": "Cara bermain",
+    "rules": [
+      "Tahan di mana saja untuk naik; lepaskan untuk meluncur turun perlahan.",
+      "Di atas bendera, ketuk Jatuhkan untuk melepas paket dengan parasut.",
+      "Mendarat di air di antara pelampung pada kecepatan aman."
+    ],
+    "support": "Dukungan",
+    "soon": "Segera hadir",
+    "privacy": "Kebijakan privasi",
+    "terms": "Ketentuan penggunaan",
+    "contact": "Hubungi kami",
+    "supportText": "Beri tahu kami apa yang terjadi, beserta model perangkat dan versi aplikasinya.",
+    "faq": "Pertanyaan umum",
+    "offlineQ": "Bisakah bermain luring?",
+    "offlineA": "Bisa. Gim seluler ini berjalan luring dan tanpa iklan.",
+    "landingQ": "Kenapa penerbanganku gagal?",
+    "landingA": "Bahan bakar habis, menyentuh awan badai, atau mendarat di luar pelampung, atau terlalu cepat di antaranya.",
+    "playIntro": "Semua yang kau butuhkan untuk satu penerbangan pos — naik, jatuhkan, lalu mendarat di air.",
+    "steps": [
+      "Tahan layar di mana saja dan Camar akan naik. Saat dilepas, ia meluncur turun perlahan; bahan bakar terus berkurang.",
+      "Terbang menuju bendera pemberhentian ini. Angin, kawanan camar, dan awan badai bisa mendorongmu keluar jalur.",
+      "Di atas bendera, ketuk Jatuhkan untuk melepas satu paket. Parasut terbuka dan paket turun ke pita sasaran.",
+      "Mendarat di air di antara pelampung pada kecepatan aman untuk menyelesaikan rute.",
+      "Belanjakan upah pengantaran untuk mesin, tangki, sayap, dan tas pos agar bisa mencapai pulau yang lebih jauh."
+    ],
+    "scoring": "Bagaimana penerbangan berakhir",
+    "batch": "Hasil",
+    "points": "Artinya",
+    "rows": [
+      [
+        "Jatuh sempurna",
+        "Paket mendarat di tengah pita sasaran."
+      ],
+      [
+        "Mendarat aman",
+        "Kau mendarat di antara pelampung di bawah kecepatan aman."
+      ],
+      [
+        "Coba lagi",
+        "Kau terbang lagi segera — selalu tersisa sedikit uang perbaikan."
+      ]
+    ],
+    "appTitle": "Soal aplikasinya",
+    "appText": "Aplikasi iOS dan Android sedang disiapkan untuk uji TestFlight. Belum ada tautan toko, dan gim ini belum bisa dimainkan di peramban.",
+    "home": "Ikhtisar gim",
+    "journal": "Jurnal",
+    "missing": "Halaman ini tidak ditemukan."
+  },
+  "th": {
+    "name": "ไปรษณีย์นางนวล",
+    "tagline": "บินส่งจดหมายข้ามเกาะ",
+    "hero": "กดเพื่อไต่ขึ้น ปล่อยเพื่อลงจอด",
+    "description": "คุณรับช่วงเครื่องบินทะเลลำเก่าของปู่กับเส้นทางส่งจดหมายข้ามเกาะมา กดค้างที่หน้าจอเพื่อไต่ขึ้น ปล่อยเพื่อร่อนลงช้า ๆ ระหว่างที่น้ำมันลดลง ปล่อยพัสดุเหนือธง แล้วลงจอดบนน้ำระหว่างทุ่นเพื่อปิดการส่งหนึ่งครั้ง เงินจากเส้นทางนำมาซ่อมนางนวล เครื่องยนต์ ถังน้ำมัน และปีกที่ดีขึ้นพาไปถึงเกาะที่ไกลกว่า ไม่มีโฆษณา ไม่ต้องจ่ายซื้อเวลา และเล่นออฟไลน์ได้",
+    "palette": [
+      "ท้องฟ้า",
+      "ทะเล",
+      "เกาะ"
+    ],
+    "route": "สี่เส้นทางบิน",
+    "how": "วิธีเล่น",
+    "rules": [
+      "กดค้างที่ใดก็ได้เพื่อไต่ขึ้น ปล่อยเพื่อร่อนลงช้า ๆ",
+      "เหนือธง แตะ 「ปล่อย」 เพื่อหย่อนพัสดุพร้อมร่มชูชีพ",
+      "ลงจอดบนน้ำระหว่างทุ่นด้วยความเร็วที่ปลอดภัย"
+    ],
+    "support": "ช่วยเหลือ",
+    "soon": "เร็ว ๆ นี้",
+    "privacy": "นโยบายความเป็นส่วนตัว",
+    "terms": "ข้อกำหนดการใช้งาน",
+    "contact": "ติดต่อเรา",
+    "supportText": "เล่าให้เราฟังว่าเกิดอะไรขึ้น พร้อมรุ่นอุปกรณ์และเวอร์ชันแอป",
+    "faq": "คำถามที่พบบ่อย",
+    "offlineQ": "เล่นออฟไลน์ได้ไหม",
+    "offlineA": "ได้ เกมบนมือถือเล่นออฟไลน์ได้และไม่มีโฆษณา",
+    "landingQ": "ทำไมเที่ยวบินจึงล้มเหลว",
+    "landingA": "น้ำมันหมด ชนเมฆพายุ หรือลงจอดนอกทุ่น หรือลงเร็อเกินไประหว่างทุ่น",
+    "playIntro": "ทุกอย่างที่ต้องใช้สำหรับเที่ยวบินส่งจดหมายหนึ่งครั้ง — ไต่ขึ้น ปล่อย แล้วลงจอดบนน้ำ",
+    "steps": [
+      "กดค้างที่หน้าจอแล้วนางนวลจะไต่ขึ้น ปล่อยแล้วจะร่อนลงช้า ๆ น้ำมันลดลงตลอดเวลา",
+      "บินไปทางธงของจุดแวะนี้ ลม ฝูงนางนวล และเมฆพายุอาจดันคุณออกนอกเส้นทาง",
+      "เหนือธง แตะ 「ปล่อย」 เพื่อปล่อยพัสดุหนึ่งชิ้น ร่มชูชีพจะกางออกและลอยลงสู่แถบเป้าหมาย",
+      "ลงจอดบนน้ำระหว่างทุ่นด้วยความเร็วที่ปลอดภัยเพื่อจบเส้นทาง",
+      "ใช้ค่าจ้างส่งของไปซ่อมเครื่องยนต์ ถังน้ำมัน ปีก และกระเป๋าไปรษณีย์ เพื่อไปถึงเกาะที่ไกลขึ้น"
+    ],
+    "scoring": "เที่ยวบินจบลงอย่างไร",
+    "batch": "ผลลัพธ์",
+    "points": "ความหมาย",
+    "rows": [
+      [
+        "ปล่อยแม่นยำ",
+        "พัสดุตกลงกลางแถบเป้าหมาย"
+      ],
+      [
+        "ลงจอดปลอดภัย",
+        "คุณลงจอดระหว่างทุ่นด้วยความเร็วต่ำกว่าที่ปลอดภัย"
+      ],
+      [
+        "บินอีกครั้ง",
+        "บินใหม่ได้ทันที — เงินซ่อมจะเหลืออยู่เสมอ"
+      ]
+    ],
+    "appTitle": "เรื่องแอป",
+    "appText": "แอป iOS และ Android กำลังเตรียมทดสอบบน TestFlight ยังไม่มีลิงก์ร้านค้า และเล่นในเบราว์เซอร์ไม่ได้",
+    "home": "ภาพรวมเกม",
+    "journal": "บันทึก",
+    "missing": "ไม่พบหน้านี้"
+  },
+  "vi": {
+    "name": "Bưu Chính Hải Âu",
+    "tagline": "Chuyến bay đưa thư nơi đảo xa",
+    "hero": "Nhấn để bay lên. Thả để hạ cánh.",
+    "description": "Bạn thừa hưởng chiếc thủy phi cơ cũ của ông và tuyến đưa thư giữa các đảo. Giữ màn hình để bay lên và thả ra để hạ độ cao từ từ khi nhiên liệu cạn dần. Thả từng bưu kiện trên ngọn cờ, rồi hạ cánh xuống mặt nước giữa các phao để hoàn tất một chuyến giao. Tiền kiếm từ tuyến bay để sửa Hải Âu: động cơ, bình xăng và đôi cánh tốt hơn đưa bạn tới những đảo xa hơn. Không quảng cáo, không trả tiền mua thời gian và chơi được ngoại tuyến.",
+    "palette": [
+      "Trời",
+      "Biển",
+      "Đảo"
+    ],
+    "route": "Bốn tuyến bay",
+    "how": "Cách chơi",
+    "rules": [
+      "Giữ màn hình ở bất kỳ đâu để bay lên; thả ra để hạ độ cao từ từ.",
+      "Trên ngọn cờ, chạm 「Thả」 để thả một bưu kiện có dù.",
+      "Hạ cánh xuống nước giữa các phao ở tốc độ an toàn."
+    ],
+    "support": "Hỗ trợ",
+    "soon": "Sắp ra mắt",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản sử dụng",
+    "contact": "Liên hệ",
+    "supportText": "Hãy cho chúng tôi biết chuyện gì đã xảy ra, kèm model thiết bị và phiên bản ứng dụng.",
+    "faq": "Câu hỏi thường gặp",
+    "offlineQ": "Có chơi ngoại tuyến được không?",
+    "offlineA": "Có. Trò chơi trên điện thoại chơi được ngoại tuyến và không có quảng cáo.",
+    "landingQ": "Vì sao chuyến bay của tôi thất bại?",
+    "landingA": "Bạn hết nhiên liệu, chạm mây bão, hoặc hạ cánh ngoài các phao, hay quá nhanh giữa chúng.",
+    "playIntro": "Mọi thứ cho một chuyến bay đưa thư — bay lên, thả xuống và hạ cánh trên mặt nước.",
+    "steps": [
+      "Giữ màn hình ở bất kỳ đâu thì Hải Âu bay lên. Thả ra thì hạ độ cao từ từ; nhiên liệu giảm suốt chuyến.",
+      "Bay về phía ngọn cờ của điểm dừng này. Gió, đàn hải âu và mây bão có thể đẩy bạn lệch hướng.",
+      "Trên ngọn cờ, chạm 「Thả」 để thả một bưu kiện. Dù mở ra và nó hạ xuống dải mục tiêu.",
+      "Hạ cánh xuống nước giữa các phao ở tốc độ an toàn để kết thúc tuyến.",
+      "Dùng tiền giao hàng để sửa động cơ, bình xăng, cánh và túi thư để tới những đảo xa hơn."
+    ],
+    "scoring": "Chuyến bay kết thúc thế nào",
+    "batch": "Kết quả",
+    "points": "Ý nghĩa",
+    "rows": [
+      [
+        "Thả hoàn hảo",
+        "Bưu kiện rơi vào giữa dải mục tiêu."
+      ],
+      [
+        "Hạ cánh an toàn",
+        "Bạn hạ cánh giữa các phao dưới tốc độ an toàn."
+      ],
+      [
+        "Bay lại",
+        "Bạn bay lại ngay — luôn còn chút tiền sửa chữa."
+      ]
+    ],
+    "appTitle": "Về ứng dụng",
+    "appText": "Ứng dụng iOS và Android đang được chuẩn bị để thử nghiệm trên TestFlight. Chưa có liên kết cửa hàng và không chơi được trên trình duyệt.",
+    "home": "Tổng quan trò chơi",
+    "journal": "Nhật ký",
+    "missing": "Không tìm thấy trang này."
+  },
+  "tr": {
+    "name": "Martı Postası",
+    "tagline": "Ada posta uçuşu",
+    "hero": "Yükselmek için bas. İnmek için bırak.",
+    "description": "Dedenden kalan eski deniz uçağını ve adalar arası posta hattını devralırsın. Ekrana basılı tutunca yükselir, bırakınca yakıt azalırken yavaşça süzülerek inersin. Her koliyi bayrağın üzerinde bırak, sonra şamandıraların arasına suya konarak bir teslimatı tamamla. Hattan kazandığın parayla Martı'yı onarırsın: daha iyi motor, depo ve kanatlar seni daha uzak adalara götürür. Reklam yok, süre satın alma yok ve çevrimdışı oynanır.",
+    "palette": [
+      "Gökyüzü",
+      "Deniz",
+      "Ada"
+    ],
+    "route": "Dört uçuş hattı",
+    "how": "Nasıl oynanır",
+    "rules": [
+      "Yükselmek için herhangi bir yere basılı tut; bırakınca yavaşça süzülerek in.",
+      "Bir bayrağın üzerinde «Bırak»a dokunarak koliyi paraşütle indir.",
+      "Şamandıraların arasına güvenli hızda suya kon."
+    ],
+    "support": "Destek",
+    "soon": "Yakında",
+    "privacy": "Gizlilik politikası",
+    "terms": "Kullanım koşulları",
+    "contact": "Bize ulaşın",
+    "supportText": "Ne olduğunu, cihaz modelin ve uygulama sürümünle birlikte bize anlat.",
+    "faq": "Sık sorulan sorular",
+    "offlineQ": "Çevrimdışı oynayabilir miyim?",
+    "offlineA": "Evet. Mobil oyun çevrimdışı çalışır ve reklam içermez.",
+    "landingQ": "Uçuşum neden başarısız oldu?",
+    "landingA": "Yakıtın biter, fırtına bulutlarına değersin ya da şamandıraların dışına veya aralarına çok hızlı konarsın.",
+    "playIntro": "Bir posta uçuşu için gereken her şey — yüksel, bırak ve suya kon.",
+    "steps": [
+      "Ekrana herhangi bir yere basılı tut, Martı yükselir. Bırakınca yavaşça iner; yakıt ise sürekli azalır.",
+      "Bu durağın bayrağına doğru uç. Rüzgâr, martı sürüleri ve fırtına bulutları seni rotadan itebilir.",
+      "Bayrağın üzerinde «Bırak»a dokunarak bir koli bırak. Paraşüt açılır ve hedef şeride doğru iner.",
+      "Hattı bitirmek için şamandıraların arasına güvenli hızda suya kon.",
+      "Teslimat gelirini motor, depo, kanat ve posta çantasına harca; daha uzak adalara ulaş."
+    ],
+    "scoring": "Bir uçuş nasıl biter",
+    "batch": "Sonuç",
+    "points": "Anlamı",
+    "rows": [
+      [
+        "Kusursuz bırakış",
+        "Koli hedef şeridin ortasına düşer."
+      ],
+      [
+        "Güvenli iniş",
+        "Şamandıraların arasına güvenli hızın altında konarsın."
+      ],
+      [
+        "Yeniden dene",
+        "Hemen tekrar uçarsın — her zaman biraz onarım parası kalır."
+      ]
+    ],
+    "appTitle": "Uygulama hakkında",
+    "appText": "iOS ve Android uygulaması TestFlight testleri için hazırlanıyor. Henüz mağaza bağlantısı yok ve oyun tarayıcıda oynanamıyor.",
+    "home": "Oyun özeti",
+    "journal": "Günlük",
+    "missing": "Bu sayfa bulunamadı."
+  }
+}

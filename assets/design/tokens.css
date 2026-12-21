@@ -1,0 +1,25 @@
+/* Gullpost design tokens — ipe_web_kit 조각은 --ipe-* 만 본다. */
+:root {
+  --gp-sky: #3f6d8c;
+  --gp-sky-deep: #23485f;
+  --gp-sea: #2f6b70;
+  --gp-sea-deep: #1d474c;
+  --gp-cloud: #eef4f6;
+  --gp-sun: #e7b24c;
+  --gp-ink: #14232b;
+  --gp-ink-muted: #566b76;
+  --gp-paper: #f4f6f5;
+  --gp-paper-line: #d9e0e0;
+  --gp-flag: #b8452f;
+  --gp-buoy: #d9822b;
+
+  /* 킷 토큰 연결 */
+  --ipe-font-sans: system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  --ipe-text: var(--gp-ink);
+  --ipe-muted: var(--gp-ink-muted);
+  --ipe-bg: var(--gp-paper);
+  --ipe-line: var(--gp-paper-line);
+  --ipe-accent: var(--gp-sea);
+  --ipe-accent-text: var(--gp-cloud);
+  --ipe-radius: 10px;
+}

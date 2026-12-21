@@ -1,0 +1,26 @@
+# Gullpost / 갈매기 우편
+
+> A story-driven one-tap island mail flight by ipe studio. Hold the screen to climb and release to glide down, drop each parcel over the flag, then settle onto the water between the buoys to finish a delivery.
+
+## Official pages
+
+- [Game overview](https://gullpost.ipe.rest/)
+- [How to play](https://gullpost.ipe.rest/play/)
+- [Journal](https://gullpost.ipe.rest/journal/)
+- [Terms of use](https://gullpost.ipe.rest/terms/)
+- [Privacy policy](https://gullpost.ipe.rest/privacy/)
+
+## Languages
+
+- [English](https://gullpost.ipe.rest/)
+- [한국어](https://gullpost.ipe.rest/ko/)
+- [日本語](https://gullpost.ipe.rest/ja/)
+- [繁體中文](https://gullpost.ipe.rest/zh-Hant/)
+- [Español](https://gullpost.ipe.rest/es/)
+- [Português (Brasil)](https://gullpost.ipe.rest/pt-BR/)
+- [Français](https://gullpost.ipe.rest/fr/)
+- [Deutsch](https://gullpost.ipe.rest/de/)
+- [Bahasa Indonesia](https://gullpost.ipe.rest/id/)
+- [ไทย](https://gullpost.ipe.rest/th/)
+- [Tiếng Việt](https://gullpost.ipe.rest/vi/)
+- [Türkçe](https://gullpost.ipe.rest/tr/)
