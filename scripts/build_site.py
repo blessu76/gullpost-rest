@@ -4,6 +4,7 @@
 import argparse
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 from urllib.parse import urlencode
@@ -22,6 +23,8 @@ DOMAIN = (ROOT / "CNAME").read_text(encoding="utf-8").strip()
 BASE = "https://" + DOMAIN
 PRIVACY = BASE + "/privacy/"
 TERMS = BASE + "/terms/"
+# 자사(회사) 공통 정책 — 게임 자체 /privacy/ /terms/ 가 아니라 ipe.rest 아래 공통 문서.
+COMMON_PRIVACY = "https://ipe.rest/privacy/"
 CONTACT = "ipe.haven@gmail.com"
 APP_VERSION = AppVersion.parse("1.0.0+1")
 COPY = json.loads((ROOT / "content/copy.json").read_text(encoding="utf-8"))
@@ -29,6 +32,15 @@ POSTS = json.loads((ROOT / "content/journal.json").read_text(encoding="utf-8"))
 LEGAL = json.loads((ROOT / "content/legal.json").read_text(encoding="utf-8"))
 SECTIONS = ("", "journal/", "play/", "privacy/", "terms/")
 ARTWORK = ("gull", "flag", "buoy")
+
+# 키트 langswitch.select_html 은 인라인 onchange= 를 붙인다(킷 원본 — 손대지 않음).
+# 인라인 이벤트 0건 정책에 맞춰 마크업에서 그 속성만 떼어내고, 동작은 assets/language.js 의
+# addEventListener('change', …) 가 맡는다(같은 화이트리스트 내부 경로로만 이동).
+_INLINE_ONCHANGE = re.compile(r'\sonchange="[^"]*"')
+
+
+def lang_select(lang, href):
+    return _INLINE_ONCHANGE.sub("", langswitch.select_html(lang, href))
 
 
 def route(lang, section=""):
@@ -209,7 +221,7 @@ def render_legal(lang, section):
   </section>
   <section class="page-section">
     <p>{esc(LEGAL[lang]["updated"])}: 2026-12-22</p>
-    <p><a href="{esc(PRIVACY if is_privacy else TERMS)}">{esc(LEGAL[lang]["common"])}</a></p>
+    <p><a href="{esc(COMMON_PRIVACY)}">{esc(LEGAL[lang]["common"])}</a></p>
   </section>
   <a class="back" href="{route(lang)}">{esc(copy["home"])}</a>
   <a class="back" href="{route(lang, other_section)}">{esc(other)}</a>
@@ -260,7 +272,7 @@ def render_page(lang, section, stylesheets, scripts, artwork):
     metadata = game_data(lang, copy) if section == "" else ""
     stylesheet_tags = "\n".join(f'<link rel="stylesheet" href="{esc(path)}">' for path in stylesheets)
     lang_entry = " data-language-entry" if lang == "en" and not missing else ""
-    select = langswitch.select_html(lang, lambda code: route(code, "" if missing else section))
+    select = lang_select(lang, lambda code: route(code, "" if missing else section))
     return f"""<!doctype html>
 <html lang="{lang}" dir="{langswitch.dir_for(lang)}"{lang_entry}>
 <head>
@@ -389,7 +401,7 @@ def render_post_page(lang, post, content, css_urls, scripts):
     title = f'{ed["title"]} | {copy["name"]}'
     description = esc(seo.meta_desc(ed["excerpt"]))
     stylesheet_tags = "\n".join(f'<link rel="stylesheet" href="{esc(path)}">' for path in css_urls)
-    select = langswitch.select_html(lang, lambda code: post_route(code, post["slug"]))
+    select = lang_select(lang, lambda code: post_route(code, post["slug"]))
     jsonld = seo.jsonld_script(journal.blogposting(
         {l: {"url": BASE + post_route(l, post["slug"]), "title": post["editions"][l]["title"]} for l in languages.SUPPORTED},
         lang, date_published=post["date"], description=ed["excerpt"], publisher=seo.org_ref(),

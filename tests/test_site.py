@@ -1,6 +1,7 @@
 import hashlib
 import json
 import re
+import subprocess
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -72,6 +73,46 @@ class SiteTests(unittest.TestCase):
                     self.assertNotIn("apps.apple.com", html)
                     self.assertNotIn("play.google.com", html)
 
+    def test_no_inline_event_handlers(self):
+        """생성된 public/ 전체에 인라인 이벤트 속성(on*)이 하나도 없어야 한다."""
+        pattern = re.compile(r"\son[a-z]+\s*=", re.IGNORECASE)
+        offline = [
+            "onchange", "onclick", "onload", "onerror", "onsubmit", "oninput",
+            "onfocus", "onblur", "onkeydown", "onmouseover", "onpointerdown",
+        ]
+        for path in sorted(site.PUBLIC.rglob("*.html")):
+            text = path.read_text(encoding="utf-8")
+            with self.subTest(path=path.relative_to(site.PUBLIC).as_posix()):
+                self.assertIsNone(pattern.search(text))
+                lowered = text.lower()
+                for name in offline:
+                    self.assertNotIn(name + "=", lowered)
+        # 생성기 자신은 이 속성을 "떼어내는" 정규식을 갖는다 — 실제로 떼어내는지 출력으로 확인한다.
+        self.assertNotIn("onchange=", site.lang_select("en", lambda code: "/" + code + "/"))
+
+    def test_common_policy_links_point_to_company(self):
+        """공통 정책 링크는 자사(ipe.rest) 주소를 가리킨다 — 게임 자체 /privacy/ 로 되돌아가지 않는다."""
+        self.assertEqual(site.COMMON_PRIVACY, "https://ipe.rest/privacy/")
+        self.assertTrue(site.COMMON_PRIVACY.startswith("https://ipe.rest/"))
+        for lang in site.languages.SUPPORTED:
+            for section in ("privacy/", "terms/"):
+                page_path = site.PUBLIC / site.route(lang, section).lstrip("/") / "index.html"
+                page = Page(page_path)
+                with self.subTest(lang=lang, section=section):
+                    self.assertEqual(len(page.find("a", href=site.COMMON_PRIVACY)), 1)
+                    # 게임 자체 정책 주소로 나가는 '바깥' 공통 링크는 없어야 한다.
+                    self.assertNotEqual(site.COMMON_PRIVACY, site.PRIVACY)
+                    self.assertNotEqual(site.COMMON_PRIVACY, site.TERMS)
+
+    def test_no_docs_directory(self):
+        """레포에 docs/ 금지 — 문서는 정본(_ipe/foundry/…) 자리에 둔다."""
+        self.assertFalse((site.ROOT / "docs").exists())
+        tracked = subprocess.run(
+            ["git", "ls-files", "docs"],
+            cwd=site.ROOT, capture_output=True, text=True,
+        ).stdout.strip()
+        self.assertEqual(tracked, "")
+
     def test_play_page_explains_mechanics(self):
         self.assertEqual(site.COPY["ko"]["how"], "노는 법")
         for lang in site.languages.SUPPORTED:
@@ -94,9 +135,9 @@ class SiteTests(unittest.TestCase):
             with self.subTest(lang=lang):
                 legal = site.LEGAL[lang]
                 self.assertEqual(set(legal), set(site.LEGAL["en"]))
-                for section, key, global_url in (
-                    ("privacy/", "privacy_intro", site.PRIVACY),
-                    ("terms/", "terms_intro", site.TERMS),
+                for section, key in (
+                    ("privacy/", "privacy_intro"),
+                    ("terms/", "terms_intro"),
                 ):
                     page_path = site.PUBLIC / site.route(lang, section).lstrip("/") / "index.html"
                     page = Page(page_path)
@@ -106,7 +147,7 @@ class SiteTests(unittest.TestCase):
                     # 이 언어판의 사이트 안 링크(머리·꼬리) + 회사 공통 문서로 나가는 링크
                     self.assertGreaterEqual(len(page.find("a", href=site.route(lang, "privacy/"))), 1)
                     self.assertGreaterEqual(len(page.find("a", href=site.route(lang, "terms/"))), 1)
-                    self.assertEqual(len(page.find("a", href=global_url)), 1)
+                    self.assertEqual(len(page.find("a", href=site.COMMON_PRIVACY)), 1)
 
     def test_journal_list_and_first_post(self):
         post = site.POSTS[0]
