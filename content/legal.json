@@ -6,7 +6,7 @@
     "privacy_points": [
       "The game plays offline. It does not need an account and does not collect your name or email to be played.",
       "No advertising and no third-party tracking scripts run on this site or in the app.",
-      "Progress (routes cleared, parts, coins) and settings (such as language) are saved only on your device. The app keeps no account and sends none of this to a server.",
+      "Settings (such as language) are saved only on your device. If a later update saves your progress (routes cleared, parts, coins), it will also stay only on your device. The app keeps no account and sends none of this to a server.",
       "This build has no iCloud sync and no Apple Game Center leaderboards. If we add either later, it will be optional and governed by Apple’s own policies, and we will update this page first.",
       "This website sets no cookies of its own and loads no external resources."
     ],
@@ -26,7 +26,7 @@
     "privacy_points": [
       "게임은 오프라인으로 동작합니다. 계정이 필요 없고, 플레이를 위해 이름이나 이메일을 받지 않습니다.",
       "이 사이트와 앱에는 광고도, 제3자 추적 스크립트도 없습니다.",
-      "진행 상황(깬 항로·부품·코인)과 설정(언어 등)은 기기에만 저장됩니다. 앱은 계정을 두지 않고, 이 내용을 서버로 보내지 않습니다.",
+      "설정(언어 등)은 기기에만 저장됩니다. 이후 업데이트에서 진행 상황(깬 항로·부품·코인)을 저장하게 되더라도 기기에만 저장합니다. 앱은 계정을 두지 않고, 이 내용을 서버로 보내지 않습니다.",
       "이번 빌드에는 iCloud 동기화와 Apple Game Center 순위표가 없습니다. 나중에 추가한다면 선택 사항으로 두고 Apple의 각 서비스 정책을 따르며, 그 전에 이 방침을 먼저 갱신합니다.",
       "이 웹사이트는 자체 쿠키를 쓰지 않고 외부 자원을 불러오지 않습니다."
     ],
@@ -46,7 +46,7 @@
     "privacy_points": [
       "ゲームはオフラインで動作します。アカウントは不要で、プレイのために氏名やメールを受け取ることはありません。",
       "このサイトとアプリには広告も第三者トラッキングもありません。",
-      "進行状況(クリアした航路・部品・コイン)と設定(言語など)は端末にのみ保存されます。アカウントは持たず、これらをサーバーへ送信することはありません。",
+      "設定(言語など)は端末にのみ保存されます。後のアップデートで進行状況(クリアした航路・部品・コイン)を保存するようになっても、それも端末にのみ保存されます。アカウントは持たず、これらをサーバーへ送信することはありません。",
       "このビルドには iCloud 同期も Apple Game Center のランキングもありません。将来追加する場合は任意とし、Apple の各サービス方針に従い、その前にこのページを更新します。",
       "このウェブサイトは独自の Cookie を使わず、外部リソースも読み込みません。"
     ],
@@ -66,7 +66,7 @@
     "privacy_points": [
       "遊戲可離線運作。不需要帳號，為了遊玩也不會收集你的姓名或電子郵件。",
       "本網站與應用程式都沒有廣告，也沒有第三方追蹤腳本。",
-      "進度(已完成的航線、零件、金幣)與設定(語言等)只存於你的裝置。應用程式不設帳號,也不會把這些內容傳到伺服器。",
+      "設定(語言等)只存於你的裝置。日後更新若開始儲存進度(已完成的航線、零件、金幣),也只會留在你的裝置。應用程式不設帳號,也不會把這些內容傳到伺服器。",
       "這個版本沒有 iCloud 同步,也沒有 Apple Game Center 排行榜。日後若加入,將是選用功能,並依 Apple 各服務政策辦理,而且我們會先更新本頁。",
       "本網站不使用自己的 Cookie，也不載入外部資源。"
     ],
@@ -86,7 +86,7 @@
     "privacy_points": [
       "El juego funciona sin conexión. No necesita cuenta y no recoge tu nombre ni tu correo para jugar.",
       "Ni este sitio ni la app muestran anuncios ni ejecutan rastreadores de terceros.",
-      "El progreso (rutas superadas, piezas, monedas) y los ajustes (como el idioma) se guardan solo en tu dispositivo. La app no tiene cuenta y no envía nada de esto a un servidor.",
+      "Los ajustes (como el idioma) se guardan solo en tu dispositivo. Si una actualización posterior guarda tu progreso (rutas superadas, piezas, monedas), también se quedará solo en tu dispositivo. La app no tiene cuenta y no envía nada de esto a un servidor.",
       "Esta versión no incluye sincronización con iCloud ni clasificaciones de Apple Game Center. Si añadimos alguna más adelante será opcional, se regirá por las políticas de Apple y actualizaremos esta página antes.",
       "Este sitio no usa cookies propias ni carga recursos externos."
     ],
@@ -106,7 +106,7 @@
     "privacy_points": [
       "O jogo funciona sem conexão. Não precisa de conta e não coleta seu nome nem e-mail para ser jogado.",
       "Nem este site nem o app exibem anúncios ou rodam rastreadores de terceiros.",
-      "O progresso (rotas concluídas, peças, moedas) e os ajustes (como o idioma) ficam só no seu aparelho. O app não tem conta e não envia nada disso a um servidor.",
+      "Os ajustes (como o idioma) ficam só no seu aparelho. Se uma atualização posterior guardar seu progresso (rotas concluídas, peças, moedas), ele também ficará só no seu aparelho. O app não tem conta e não envia nada disso a um servidor.",
       "Esta versão não tem sincronização com o iCloud nem rankings do Apple Game Center. Se adicionarmos algum no futuro, será opcional, seguirá as políticas da Apple e atualizaremos esta página antes.",
       "Este site não usa cookies próprios nem carrega recursos externos."
     ],
@@ -126,7 +126,7 @@
     "privacy_points": [
       "Le jeu fonctionne hors ligne. Il ne demande pas de compte et ne collecte ni votre nom ni votre e-mail pour être joué.",
       "Ni ce site ni l'app n'affichent de publicité ni n'exécutent de traqueurs tiers.",
-      "La progression (tournées terminées, pièces, jetons) et les réglages (comme la langue) sont enregistrés uniquement sur votre appareil. L'app ne tient aucun compte et n'envoie rien de tout cela à un serveur.",
+      "Les réglages (comme la langue) sont enregistrés uniquement sur votre appareil. Si une mise à jour ultérieure enregistre votre progression (tournées terminées, pièces, jetons), elle aussi restera uniquement sur votre appareil. L'app ne tient aucun compte et n'envoie rien de tout cela à un serveur.",
       "Cette version n'a ni synchronisation iCloud ni classements Apple Game Center. Si nous en ajoutons plus tard, ce sera facultatif, soumis aux politiques d'Apple, et nous mettrons d'abord cette page à jour.",
       "Ce site n'utilise pas de cookies propres et ne charge aucune ressource externe."
     ],
@@ -146,7 +146,7 @@
     "privacy_points": [
       "Das Spiel läuft offline. Es braucht kein Konto und erhebt zum Spielen weder deinen Namen noch deine E-Mail.",
       "Weder diese Seite noch die App zeigen Werbung oder laden Tracker Dritter.",
-      "Fortschritt (geschaffte Routen, Teile, Münzen) und Einstellungen (etwa die Sprache) werden nur auf deinem Gerät gespeichert. Die App führt kein Konto und sendet nichts davon an einen Server.",
+      "Einstellungen (etwa die Sprache) werden nur auf deinem Gerät gespeichert. Falls ein späteres Update deinen Fortschritt (geschaffte Routen, Teile, Münzen) speichert, bleibt auch dieser nur auf deinem Gerät. Die App führt kein Konto und sendet nichts davon an einen Server.",
       "Diese Version hat weder iCloud-Abgleich noch Apple-Game-Center-Ranglisten. Falls wir später etwas davon ergänzen, ist es optional, folgt Apples jeweiligen Richtlinien, und wir aktualisieren vorher diese Seite.",
       "Diese Website setzt keine eigenen Cookies und lädt keine externen Ressourcen."
     ],
@@ -166,7 +166,7 @@
     "privacy_points": [
       "Gim berjalan luring. Tidak perlu akun dan tidak mengumpulkan nama atau surelmu untuk dimainkan.",
       "Baik situs ini maupun aplikasinya tidak menampilkan iklan atau menjalankan pelacak pihak ketiga.",
-      "Progres (rute yang tuntas, komponen, koin) dan pengaturan (seperti bahasa) hanya disimpan di perangkatmu. Aplikasi tidak punya akun dan tidak mengirim hal ini ke server.",
+      "Pengaturan (seperti bahasa) hanya disimpan di perangkatmu. Jika pembaruan berikutnya menyimpan progresmu (rute yang tuntas, komponen, koin), itu pun hanya tersimpan di perangkatmu. Aplikasi tidak punya akun dan tidak mengirim hal ini ke server.",
       "Versi ini tidak punya sinkronisasi iCloud maupun papan peringkat Apple Game Center. Bila nanti kami menambahkannya, sifatnya opsional, mengikuti kebijakan Apple masing-masing, dan kami akan memperbarui halaman ini lebih dulu.",
       "Situs ini tidak memakai kuki sendiri dan tidak memuat sumber daya luar."
     ],
@@ -186,7 +186,7 @@
     "privacy_points": [
       "เกมเล่นออฟไลน์ได้ ไม่ต้องมีบัญชี และไม่เก็บชื่อหรืออีเมลของคุณเพื่อเล่น",
       "ทั้งเว็บไซต์และแอปไม่มีโฆษณา และไม่รันตัวติดตามของบุคคลที่สาม",
-      "ความคืบหน้า (เส้นทางที่ผ่าน ชิ้นส่วน เหรียญ) และการตั้งค่า (เช่น ภาษา) เก็บไว้ในอุปกรณ์ของคุณเท่านั้น แอปไม่มีบัญชีและไม่ส่งข้อมูลเหล่านี้ไปยังเซิร์ฟเวอร์",
+      "การตั้งค่า (เช่น ภาษา) เก็บไว้ในอุปกรณ์ของคุณเท่านั้น หากการอัปเดตในภายหลังบันทึกความคืบหน้าของคุณ (เส้นทางที่ผ่าน ชิ้นส่วน เหรียญ) ข้อมูลนั้นก็จะอยู่ในอุปกรณ์ของคุณเท่านั้นเช่นกัน แอปไม่มีบัญชีและไม่ส่งข้อมูลเหล่านี้ไปยังเซิร์ฟเวอร์",
       "เวอร์ชันนี้ไม่มีการซิงก์ iCloud และไม่มีตารางอันดับของ Apple Game Center หากภายหลังเราเพิ่มสิ่งใด จะเป็นแบบเลือกได้ เป็นไปตามนโยบายบริการของ Apple และเราจะอัปเดตหน้านี้ก่อน",
       "เว็บไซต์นี้ไม่ใช้คุกกี้ของตัวเองและไม่โหลดทรัพยากรภายนอก"
     ],
@@ -206,7 +206,7 @@
     "privacy_points": [
       "Trò chơi chạy ngoại tuyến. Không cần tài khoản và không thu tên hay email của bạn để chơi.",
       "Cả trang web lẫn ứng dụng đều không có quảng cáo và không chạy trình theo dõi của bên thứ ba.",
-      "Tiến trình (tuyến đã qua, linh kiện, xu) và cài đặt (như ngôn ngữ) chỉ được lưu trên thiết bị của bạn. Ứng dụng không có tài khoản và không gửi những thứ này lên máy chủ.",
+      "Cài đặt (như ngôn ngữ) chỉ được lưu trên thiết bị của bạn. Nếu một bản cập nhật sau này lưu tiến trình của bạn (tuyến đã qua, linh kiện, xu), nó cũng sẽ chỉ ở trên thiết bị của bạn. Ứng dụng không có tài khoản và không gửi những thứ này lên máy chủ.",
       "Bản này không có đồng bộ iCloud lẫn bảng xếp hạng Apple Game Center. Nếu sau này chúng tôi thêm, chúng sẽ là tùy chọn, theo chính sách từng dịch vụ của Apple, và chúng tôi sẽ cập nhật trang này trước.",
       "Trang web này không dùng cookie riêng và không tải tài nguyên bên ngoài."
     ],
@@ -226,7 +226,7 @@
     "privacy_points": [
       "Oyun çevrimdışı çalışır. Hesap gerekmez ve oynanması için adını ya da e-postanı toplamaz.",
       "Ne bu site ne de uygulama reklam gösterir veya üçüncü taraf izleyici çalıştırır.",
-      "İlerleme (bitirilen hatlar, parçalar, paralar) ve ayarlar (dil gibi) yalnızca cihazında saklanır. Uygulama hesap tutmaz ve bunları bir sunucuya göndermez.",
+      "Ayarlar (dil gibi) yalnızca cihazında saklanır. İlerideki bir güncelleme ilerlemeni (bitirilen hatlar, parçalar, paralar) kaydederse, o da yalnızca cihazında kalır. Uygulama hesap tutmaz ve bunları bir sunucuya göndermez.",
       "Bu sürümde iCloud eşitlemesi ve Apple Game Center sıralamaları yok. İleride eklersek isteğe bağlı olur, Apple'ın ilgili hizmet politikalarına uyar ve önce bu sayfayı güncelleriz.",
       "Bu site kendi çerezlerini kullanmaz ve dış kaynak yüklemez."
     ],
