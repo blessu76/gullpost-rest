@@ -6,8 +6,8 @@
     "privacy_points": [
       "The game plays offline. It does not need an account and does not collect your name or email to be played.",
       "No advertising and no third-party tracking scripts run on this site or in the app.",
-      "Progress (routes cleared, parts, coins) is saved on your device; on iOS it may sync through your own iCloud key-value store.",
-      "Optional leaderboards use Apple Game Center. You choose a nickname there; nothing is sent unless you open a board.",
+      "Progress (routes cleared, parts, coins) and settings (such as language) are saved only on your device. The app keeps no account and sends none of this to a server.",
+      "This build has no iCloud sync and no Apple Game Center leaderboards. If we add either later, it will be optional and governed by Apple’s own policies, and we will update this page first.",
       "This website sets no cookies of its own and loads no external resources."
     ],
     "terms_intro": "These terms cover your use of the Gullpost website and the Gullpost mobile game, provided by ipe studio.",
@@ -26,8 +26,8 @@
     "privacy_points": [
       "게임은 오프라인으로 동작합니다. 계정이 필요 없고, 플레이를 위해 이름이나 이메일을 받지 않습니다.",
       "이 사이트와 앱에는 광고도, 제3자 추적 스크립트도 없습니다.",
-      "진행 상황(깬 항로·부품·코인)은 기기에 저장되고, iOS에서는 이용자 본인의 iCloud 키-값 저장소로 동기화될 수 있습니다.",
-      "선택형 순위표는 Apple Game Center를 씁니다. 닉네임은 그곳에서 직접 정하고, 순위표를 열지 않으면 아무것도 보내지 않습니다.",
+      "진행 상황(깬 항로·부품·코인)과 설정(언어 등)은 기기에만 저장됩니다. 앱은 계정을 두지 않고, 이 내용을 서버로 보내지 않습니다.",
+      "이번 빌드에는 iCloud 동기화와 Apple Game Center 순위표가 없습니다. 나중에 추가한다면 선택 사항으로 두고 Apple의 각 서비스 정책을 따르며, 그 전에 이 방침을 먼저 갱신합니다.",
       "이 웹사이트는 자체 쿠키를 쓰지 않고 외부 자원을 불러오지 않습니다."
     ],
     "terms_intro": "이 약관은 ipe studio가 제공하는 「갈매기 우편」 웹사이트와 모바일 게임의 이용에 적용됩니다.",
@@ -46,8 +46,8 @@
     "privacy_points": [
       "ゲームはオフラインで動作します。アカウントは不要で、プレイのために氏名やメールを受け取ることはありません。",
       "このサイトとアプリには広告も第三者トラッキングもありません。",
-      "進行状況(クリアした航路・部品・コイン)は端末に保存され、iOS ではご自身の iCloud キー値ストアで同期されることがあります。",
-      "任意のランキングは Apple Game Center を使います。ニックネームはそこで決め、ランキングを開かない限り何も送信しません。",
+      "進行状況(クリアした航路・部品・コイン)と設定(言語など)は端末にのみ保存されます。アカウントは持たず、これらをサーバーへ送信することはありません。",
+      "このビルドには iCloud 同期も Apple Game Center のランキングもありません。将来追加する場合は任意とし、Apple の各サービス方針に従い、その前にこのページを更新します。",
       "このウェブサイトは独自の Cookie を使わず、外部リソースも読み込みません。"
     ],
     "terms_intro": "本規約は、ipe studio が提供する「カモメ便」のウェブサイトとモバイルゲームの利用に適用されます。",
@@ -66,8 +66,8 @@
     "privacy_points": [
       "遊戲可離線運作。不需要帳號，為了遊玩也不會收集你的姓名或電子郵件。",
       "本網站與應用程式都沒有廣告，也沒有第三方追蹤腳本。",
-      "進度(已完成的航線、零件、金幣)存於你的裝置；在 iOS 上可能透過你自己的 iCloud 鍵值儲存同步。",
-      "選用的排行榜使用 Apple Game Center。你在那裡自選暱稱；不開啟排行榜就不會送出任何資料。",
+      "進度(已完成的航線、零件、金幣)與設定(語言等)只存於你的裝置。應用程式不設帳號,也不會把這些內容傳到伺服器。",
+      "這個版本沒有 iCloud 同步,也沒有 Apple Game Center 排行榜。日後若加入,將是選用功能,並依 Apple 各服務政策辦理,而且我們會先更新本頁。",
       "本網站不使用自己的 Cookie，也不載入外部資源。"
     ],
     "terms_intro": "本條款適用於你對 ipe studio 所提供的《海鷗郵便》網站與行動遊戲之使用。",
@@ -86,8 +86,8 @@
     "privacy_points": [
       "El juego funciona sin conexión. No necesita cuenta y no recoge tu nombre ni tu correo para jugar.",
       "Ni este sitio ni la app muestran anuncios ni ejecutan rastreadores de terceros.",
-      "El progreso (rutas superadas, piezas, monedas) se guarda en tu dispositivo; en iOS puede sincronizarse con tu propio almacén clave-valor de iCloud.",
-      "Las clasificaciones opcionales usan Apple Game Center. Eliges allí tu apodo; no se envía nada si no abres una tabla.",
+      "El progreso (rutas superadas, piezas, monedas) y los ajustes (como el idioma) se guardan solo en tu dispositivo. La app no tiene cuenta y no envía nada de esto a un servidor.",
+      "Esta versión no incluye sincronización con iCloud ni clasificaciones de Apple Game Center. Si añadimos alguna más adelante será opcional, se regirá por las políticas de Apple y actualizaremos esta página antes.",
       "Este sitio no usa cookies propias ni carga recursos externos."
     ],
     "terms_intro": "Estos términos rigen tu uso del sitio y del juego móvil Correo Gaviota, ofrecidos por ipe studio.",
@@ -106,8 +106,8 @@
     "privacy_points": [
       "O jogo funciona sem conexão. Não precisa de conta e não coleta seu nome nem e-mail para ser jogado.",
       "Nem este site nem o app exibem anúncios ou rodam rastreadores de terceiros.",
-      "O progresso (rotas concluídas, peças, moedas) fica no seu aparelho; no iOS pode sincronizar pelo seu próprio armazenamento chave-valor do iCloud.",
-      "Os rankings opcionais usam o Apple Game Center. Você escolhe lá seu apelido; nada é enviado se você não abrir uma tabela.",
+      "O progresso (rotas concluídas, peças, moedas) e os ajustes (como o idioma) ficam só no seu aparelho. O app não tem conta e não envia nada disso a um servidor.",
+      "Esta versão não tem sincronização com o iCloud nem rankings do Apple Game Center. Se adicionarmos algum no futuro, será opcional, seguirá as políticas da Apple e atualizaremos esta página antes.",
       "Este site não usa cookies próprios nem carrega recursos externos."
     ],
     "terms_intro": "Estes termos regem seu uso do site e do jogo para celular Correio Gaivota, oferecidos pela ipe studio.",
@@ -126,8 +126,8 @@
     "privacy_points": [
       "Le jeu fonctionne hors ligne. Il ne demande pas de compte et ne collecte ni votre nom ni votre e-mail pour être joué.",
       "Ni ce site ni l'app n'affichent de publicité ni n'exécutent de traqueurs tiers.",
-      "La progression (tournées terminées, pièces, jetons) est enregistrée sur votre appareil ; sur iOS, elle peut se synchroniser via votre propre stockage clé-valeur iCloud.",
-      "Les classements optionnels utilisent Apple Game Center. Vous y choisissez un pseudo ; rien n'est envoyé si vous n'ouvrez pas un tableau.",
+      "La progression (tournées terminées, pièces, jetons) et les réglages (comme la langue) sont enregistrés uniquement sur votre appareil. L'app ne tient aucun compte et n'envoie rien de tout cela à un serveur.",
+      "Cette version n'a ni synchronisation iCloud ni classements Apple Game Center. Si nous en ajoutons plus tard, ce sera facultatif, soumis aux politiques d'Apple, et nous mettrons d'abord cette page à jour.",
       "Ce site n'utilise pas de cookies propres et ne charge aucune ressource externe."
     ],
     "terms_intro": "Ces conditions régissent votre usage du site et du jeu mobile Courrier Goéland, fournis par ipe studio.",
@@ -146,8 +146,8 @@
     "privacy_points": [
       "Das Spiel läuft offline. Es braucht kein Konto und erhebt zum Spielen weder deinen Namen noch deine E-Mail.",
       "Weder diese Seite noch die App zeigen Werbung oder laden Tracker Dritter.",
-      "Fortschritt (geschaffte Routen, Teile, Münzen) wird auf deinem Gerät gespeichert; auf iOS kann er über deinen eigenen iCloud-Schlüssel-Wert-Speicher abgeglichen werden.",
-      "Optionale Ranglisten nutzen Apple Game Center. Den Namen wählst du dort; ohne geöffnete Liste wird nichts gesendet.",
+      "Fortschritt (geschaffte Routen, Teile, Münzen) und Einstellungen (etwa die Sprache) werden nur auf deinem Gerät gespeichert. Die App führt kein Konto und sendet nichts davon an einen Server.",
+      "Diese Version hat weder iCloud-Abgleich noch Apple-Game-Center-Ranglisten. Falls wir später etwas davon ergänzen, ist es optional, folgt Apples jeweiligen Richtlinien, und wir aktualisieren vorher diese Seite.",
       "Diese Website setzt keine eigenen Cookies und lädt keine externen Ressourcen."
     ],
     "terms_intro": "Diese Bedingungen gelten für deine Nutzung der Website und des Handyspiels Möwenpost von ipe studio.",
@@ -166,8 +166,8 @@
     "privacy_points": [
       "Gim berjalan luring. Tidak perlu akun dan tidak mengumpulkan nama atau surelmu untuk dimainkan.",
       "Baik situs ini maupun aplikasinya tidak menampilkan iklan atau menjalankan pelacak pihak ketiga.",
-      "Progres (rute yang tuntas, komponen, koin) disimpan di perangkatmu; di iOS bisa tersinkron lewat penyimpanan kunci-nilai iCloud milikmu sendiri.",
-      "Papan peringkat opsional memakai Apple Game Center. Kau memilih nama panggilan di sana; tidak ada yang dikirim bila kau tidak membuka papan.",
+      "Progres (rute yang tuntas, komponen, koin) dan pengaturan (seperti bahasa) hanya disimpan di perangkatmu. Aplikasi tidak punya akun dan tidak mengirim hal ini ke server.",
+      "Versi ini tidak punya sinkronisasi iCloud maupun papan peringkat Apple Game Center. Bila nanti kami menambahkannya, sifatnya opsional, mengikuti kebijakan Apple masing-masing, dan kami akan memperbarui halaman ini lebih dulu.",
       "Situs ini tidak memakai kuki sendiri dan tidak memuat sumber daya luar."
     ],
     "terms_intro": "Ketentuan ini mengatur penggunaanmu atas situs dan gim seluler Pos Camar yang disediakan ipe studio.",
@@ -186,8 +186,8 @@
     "privacy_points": [
       "เกมเล่นออฟไลน์ได้ ไม่ต้องมีบัญชี และไม่เก็บชื่อหรืออีเมลของคุณเพื่อเล่น",
       "ทั้งเว็บไซต์และแอปไม่มีโฆษณา และไม่รันตัวติดตามของบุคคลที่สาม",
-      "ความคืบหน้า (เส้นทางที่ผ่าน ชิ้นส่วน เหรียญ) เก็บไว้ในอุปกรณ์ของคุณ บน iOS อาจซิงก์ผ่านที่เก็บคีย์-ค่าของ iCloud ของคุณเอง",
-      "ตารางอันดับแบบเลือกได้ใช้ Apple Game Center คุณตั้งชื่อเล่นที่นั่น และจะไม่มีการส่งข้อมูลหากคุณไม่เปิดตาราง",
+      "ความคืบหน้า (เส้นทางที่ผ่าน ชิ้นส่วน เหรียญ) และการตั้งค่า (เช่น ภาษา) เก็บไว้ในอุปกรณ์ของคุณเท่านั้น แอปไม่มีบัญชีและไม่ส่งข้อมูลเหล่านี้ไปยังเซิร์ฟเวอร์",
+      "เวอร์ชันนี้ไม่มีการซิงก์ iCloud และไม่มีตารางอันดับของ Apple Game Center หากภายหลังเราเพิ่มสิ่งใด จะเป็นแบบเลือกได้ เป็นไปตามนโยบายบริการของ Apple และเราจะอัปเดตหน้านี้ก่อน",
       "เว็บไซต์นี้ไม่ใช้คุกกี้ของตัวเองและไม่โหลดทรัพยากรภายนอก"
     ],
     "terms_intro": "ข้อกำหนดนี้ใช้กับการใช้เว็บไซต์และเกมบนมือถือไปรษณีย์นางนวลที่ ipe studio ให้บริการ",
@@ -206,8 +206,8 @@
     "privacy_points": [
       "Trò chơi chạy ngoại tuyến. Không cần tài khoản và không thu tên hay email của bạn để chơi.",
       "Cả trang web lẫn ứng dụng đều không có quảng cáo và không chạy trình theo dõi của bên thứ ba.",
-      "Tiến trình (tuyến đã qua, linh kiện, xu) được lưu trên thiết bị của bạn; trên iOS có thể đồng bộ qua kho khóa-giá trị iCloud của chính bạn.",
-      "Bảng xếp hạng tùy chọn dùng Apple Game Center. Bạn tự chọn biệt danh ở đó; không có gì được gửi nếu bạn không mở bảng.",
+      "Tiến trình (tuyến đã qua, linh kiện, xu) và cài đặt (như ngôn ngữ) chỉ được lưu trên thiết bị của bạn. Ứng dụng không có tài khoản và không gửi những thứ này lên máy chủ.",
+      "Bản này không có đồng bộ iCloud lẫn bảng xếp hạng Apple Game Center. Nếu sau này chúng tôi thêm, chúng sẽ là tùy chọn, theo chính sách từng dịch vụ của Apple, và chúng tôi sẽ cập nhật trang này trước.",
       "Trang web này không dùng cookie riêng và không tải tài nguyên bên ngoài."
     ],
     "terms_intro": "Các điều khoản này áp dụng cho việc bạn dùng trang web và trò chơi di động Bưu Chính Hải Âu do ipe studio cung cấp.",
@@ -226,8 +226,8 @@
     "privacy_points": [
       "Oyun çevrimdışı çalışır. Hesap gerekmez ve oynanması için adını ya da e-postanı toplamaz.",
       "Ne bu site ne de uygulama reklam gösterir veya üçüncü taraf izleyici çalıştırır.",
-      "İlerleme (bitirilen hatlar, parçalar, paralar) cihazında saklanır; iOS'ta kendi iCloud anahtar-değer deposuyla eşitlenebilir.",
-      "İsteğe bağlı sıralamalar Apple Game Center kullanır. Takma adı orada sen seçersin; bir tabloyu açmazsan hiçbir şey gönderilmez.",
+      "İlerleme (bitirilen hatlar, parçalar, paralar) ve ayarlar (dil gibi) yalnızca cihazında saklanır. Uygulama hesap tutmaz ve bunları bir sunucuya göndermez.",
+      "Bu sürümde iCloud eşitlemesi ve Apple Game Center sıralamaları yok. İleride eklersek isteğe bağlı olur, Apple'ın ilgili hizmet politikalarına uyar ve önce bu sayfayı güncelleriz.",
       "Bu site kendi çerezlerini kullanmaz ve dış kaynak yüklemez."
     ],
     "terms_intro": "Bu koşullar, ipe studio'nun sunduğu Martı Postası sitesini ve mobil oyununu kullanımını kapsar.",
